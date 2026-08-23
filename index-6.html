@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#6c2038">
-<title>Brigadas de Salud · Fuerza Generacional CFMM</title>
+<title>Brigadas de Salud·Fuerza Generacional-CFMM</title>
 <style>
 :root{
   --bg:#f2f0ec;--surface:#fff;--surface2:#f8f6f3;--surface3:#ece8e2;
@@ -26,7 +26,7 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}[hidden]{display
 .content{padding:26px;max-width:1700px;margin:auto}.view{display:none;animation:fade .2s}.view.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(4px)}}.viewHead{margin-bottom:20px}.viewHead h1{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px}.stat span{color:var(--muted);font-size:12px;font-weight:800}.stat strong{display:block;font-size:30px;line-height:1.1;margin-top:6px}.dashboard{display:grid;grid-template-columns:1.35fr .65fr;gap:18px}.bars{display:grid;gap:12px}.bar{display:grid;grid-template-columns:130px 1fr 42px;gap:10px;align-items:center;font-size:13px}.track{height:10px;border-radius:999px;background:var(--surface3);overflow:hidden}.track i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--brand2));min-width:2px}.fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--brand2));min-width:2px}
 .tableWrap{overflow:auto;border:1px solid var(--line);border-radius:13px;background:#fff}table{width:100%;border-collapse:collapse;min-width:760px}th,td{padding:12px 13px;border-bottom:1px solid #e8e4df;text-align:left;vertical-align:top;font-size:13px}th{background:#f2efeb;color:#514b48;text-transform:uppercase;letter-spacing:.06em;font-size:11px;position:sticky;top:0;z-index:1}tr:last-child td{border-bottom:0}.empty{padding:34px;text-align:center;color:var(--muted)}
-.status{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:900;white-space:nowrap}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}.waiting{color:#865a09;background:#f8e9bd}.in_service{color:#27684d;background:#dff0e8}.completed{color:#963d3d;background:#f4dcdc}.cancelled{color:#555f68;background:#e7eaed}.available{color:#27684d;background:#dff0e8}.busy{color:#8b4f08;background:#f8e9bd}.availabilitySummary{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:13px}.staffBusyDetail{border-left:3px solid var(--warn);padding-left:9px}.securityWatermark{position:fixed;inset:auto 18px 18px auto;z-index:90;pointer-events:none;user-select:none;max-width:min(460px,75vw);padding:7px 10px;border-radius:9px;background:rgba(36,29,32,.07);color:rgba(36,29,32,.28);font-size:10px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;backdrop-filter:blur(2px)}.jsonExportCard{background:linear-gradient(145deg,#fff,#f8f2f4);border:1px solid #ddcbd2}.databaseModeNote{margin-bottom:16px}.protectedNotice{font-size:12px;color:var(--muted);margin-top:10px}
+.status{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:900;white-space:nowrap}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}.waiting{color:#865a09;background:#f8e9bd}.in_service{color:#27684d;background:#dff0e8}.completed{color:#963d3d;background:#f4dcdc}.cancelled{color:#555f68;background:#e7eaed}.available{color:#27684d;background:#dff0e8}.busy{color:#8b4f08;background:#f8e9bd}.availabilitySummary{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:13px}.staffBusyDetail{border-left:3px solid var(--warn);padding-left:9px}.securityWatermark{position:fixed;inset:auto 18px 18px auto;z-index:90;pointer-events:none;user-select:none;max-width:min(460px,75vw);padding:7px 10px;border-radius:9px;background:rgba(36,29,32,.07);color:rgba(36,29,32,.28);font-size:10px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;backdrop-filter:blur(2px)}.jsonExportCard{background:linear-gradient(145deg,#fff,#f8f2f4);border:1px solid #ddcbd2}.databaseModeNote{margin-bottom:16px}.protectedNotice{font-size:12px;color:var(--muted);margin-top:10px}.lotManager{margin-top:14px;border:1px dashed #d8c0ca;background:#fcf8fa;border-radius:16px;padding:14px}.lotRows{display:grid;gap:10px}.lotRow{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:10px;align-items:end}.lotHint{font-size:12px;color:var(--muted);margin-top:8px}.rxGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.rxCard{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff;display:grid;gap:10px}.rxMeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.rxMedList{display:grid;gap:8px}.rxMed{border:1px solid #e7d8de;background:#faf7f8;border-radius:12px;padding:10px}.rxActions{display:flex;flex-wrap:wrap;gap:8px}.rxStat{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:12px}.rxStat strong{display:block;font-size:20px}.expiryBad{color:var(--bad)}.expiryWarn{color:var(--warn)}.expiryOk{color:var(--ok)}
 .section{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}.section h3{margin:0 0 13px}.note{border-left:4px solid var(--brand);background:var(--brandSoft);padding:11px 13px;border-radius:0 10px 10px 0;color:#5e2a3c;font-size:13px}.queue{display:grid;gap:9px;max-height:630px;overflow:auto}.queueItem{border:1px solid var(--line);border-radius:13px;padding:12px;display:grid;gap:8px;background:#fff}.queueHead{display:flex;justify-content:space-between;gap:12px}.queueHead strong,.queueHead small{display:block}.queueHead small{margin-top:3px;color:var(--muted)}.queueItem small{color:var(--muted)}.chip{display:inline-flex;border:1px solid var(--line);background:var(--surface2);border-radius:999px;padding:4px 8px;font-size:11px;font-weight:750}
 .vitals{display:grid;grid-template-columns:repeat(4,minmax(140px,1fr));gap:12px}.vital{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:12px}.vital span{color:var(--muted);font-size:11px;text-transform:uppercase;font-weight:800}.vital strong{display:block;font-size:18px;margin-top:5px}.medPanel{background:#fbf5f7;border:1px solid #e7cad4;border-radius:14px;padding:14px}.medLine{display:grid;grid-template-columns:minmax(150px,.8fr) minmax(180px,1fr) minmax(190px,1.15fr) 105px auto;gap:9px;align-items:end;margin-top:9px}.stock{width:13px;height:13px;border-radius:50%;display:inline-block}.green{background:var(--ok)}.yellow{background:#d69a2a}.red{background:var(--bad)}
 .historyGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:14px}.historyCard{border:1px solid var(--line);border-radius:15px;padding:16px;background:#fff;display:grid;gap:11px}.historyCard h3{margin:0}.historyCard p{margin:0;color:var(--muted);font-size:13px}.special{display:grid;grid-template-columns:1fr .58fr;gap:18px}.autosave{border:1px dashed #c8b9bf;border-radius:13px;padding:14px;background:#fbf8f9;color:#624654;font-size:13px}
@@ -37,7 +37,7 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}[hidden]{display
 @media(max-width:700px){.content{padding:18px 13px 28px}.topbar{height:68px;padding:0 13px}.syncText,.userCopy{display:none}.g2,.g3,.g4{grid-template-columns:1fr}.span2{grid-column:auto}.stats{grid-template-columns:1fr 1fr}.card{padding:16px}.viewHead,.cardHead{flex-direction:column}.login{padding:0}.loginShell{border-radius:0;min-height:100vh}.hero{min-height:330px;padding:27px}.loginPanel{padding:27px}.heroFeatures{grid-template-columns:1fr}.medLine{grid-template-columns:1fr;border:1px solid var(--line);padding:11px;border-radius:12px}.backupGrid{grid-template-columns:1fr}}
 @media(max-width:430px){.stats,.vitals{grid-template-columns:1fr}}@media print{body>*{display:none!important}body:after{content:"Impresión bloqueada: información clínica confidencial";display:block!important;padding:40px;font:700 18px system-ui;color:#222}.securityWatermark{display:none!important}}
 
-
+/* Mejoras de conexión, PDF e importación XLSX */
 .orb.good{background:var(--ok);box-shadow:0 0 0 12px rgba(47,123,89,.09)}
 .muted{color:var(--muted)}
 .importPanel{border:1px solid #ddcbd2;background:linear-gradient(145deg,#fff,#fbf6f8);border-radius:16px;padding:17px}
@@ -59,7 +59,7 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}[hidden]{display
 @media(max-width:700px){.connectionGrid,.inventoryStats{grid-template-columns:1fr}.pdfPreview object,.pdfPreview iframe{height:58vh}}
 
 
-
+/* Mejoras 4.0: expedientes, visor PDF por canvas, configuración y seguridad */
 .pdfRenderShell{display:grid;gap:14px}.pdfRenderToolbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--surface2)}
 .pdfCanvasWrap{display:grid;gap:18px;max-height:68vh;overflow:auto;padding:14px;border:1px solid var(--line);border-radius:14px;background:#777}.pdfPage{display:block;max-width:100%;height:auto;margin:auto;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.28);border-radius:3px}.pdfLoading{padding:48px;text-align:center;background:#fff;border-radius:12px}.pdfLoading strong{display:block;margin-bottom:6px}.pdfError{padding:20px;border:1px solid #e7bcbc;background:#fff5f5;color:#7f2929;border-radius:12px}
 .recordHero{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start;padding:17px;border:1px solid #decbd2;background:linear-gradient(135deg,#fbf4f6,#fff);border-radius:16px}.recordHero h3{margin:0 0 5px;font-size:22px}.recordMeta{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.recordSection{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:14px}.recordSection>header{padding:12px 14px;background:var(--surface2);display:flex;justify-content:space-between;gap:10px}.recordSection>header h3{margin:0;font-size:15px}.recordSectionBody{padding:14px}.recordGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:9px}.recordField{padding:10px;border:1px solid #e6e1dc;border-radius:10px;background:#fff}.recordField span{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:850;margin-bottom:4px}.recordField strong{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.recordEmpty{color:var(--muted);font-style:italic}
@@ -76,28 +76,29 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}[hidden]{display
     <div class="hero">
       <div class="logo">
         <svg viewBox="0 0 96 96" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop stop-color="#d8a2b4"/><stop offset=".55" stop-color="#9a3d5a"/><stop offset="1" stop-color="#6c2038"/></linearGradient></defs><path d="M8 27h48l-8 14H3zM3 45h43l-8 14H0zM0 63h36l-8 14H0z" fill="url(#lg)"/><g transform="translate(48 14)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24l8-8 9 9-8 8zM28 40l8-8 9 9-8 8zM12 56l8-8 9 9-8 8zM-4 40l8-8 9 9-8 8z"/><path d="M20 16l4-4c4-4 10-4 14 0l8 8c4 4 4 10 0 14l-3 3M36 48l-9 9c-4 4-10 4-14 0l-8-8c-4-4-4-10 0-14l3-3"/></g></svg>
-        <div><strong>Fuerza Generacional</strong><small>Brigadas de Salud</small><small>CFMM</small></div>
+        <div><strong>Fuerza Generacional</strong><small>Brigadas de Salud-CFMM</small></div>
       </div>
       <div class="heroContent">
-        <div class="eyebrow" style="color:#e9cbd5">JORNADAS DE SALUD</div>
+        <div class="eyebrow" style="color:#e9cbd5">CFMM </div>
         <h1>Atención ordenada, segura y en tiempo real.</h1>
-         <small>DUDAS O MENSAJES AL WHATS 2212683055</small>
         <div class="heroFeatures">
-          <div class="heroFeature">⚡ Actualización en tiempo real para todos</div>
-          <div class="heroFeature">🩺</div>
+          <div class="heroFeature">☁️ DUDAS O SUGERENCIAS MANDA WHATS AL 221 268 3055 </div>
+          <div class="heroFeature">⚡ ORGANIZACION NO GUBERNAMENTAL</div>
+          <div class="heroFeature">📄 UBICANOS EN DIAGONAL BENITO JUAREZ 28 NUEVA ANTEQUERA PUEBLA</div>
+          <div class="heroFeature">🩺 SOLO PERSONAL AUTORIZADO </div>
         </div>
       </div>
       <small class="heroClock">Hora del dispositivo: <span id="loginClock">—</span></small>
     </div>
     <div class="loginPanel">
-      <div class="eyebrow">Acceso protegido</div><h2>Iniciar sesión</h2>ASEGURATE DE COLOCAR BIEN TUS DATOS<p></p>
+      <div class="eyebrow">Acceso protegido</div><h2>Iniciar sesión</h2><p>ASEGURATE QUE TU USUARIO Y CONTRASEÑA SEAN CORRECTOS</p>
       <form id="loginForm">
         <div class="field"><label>Usuario</label><input id="loginUser" autocomplete="username" required placeholder="Usuario asignado"></div>
         <div class="field"><label>Contraseña</label><div class="passwordWrap"><input id="loginPass" type="password" autocomplete="current-password" required><button type="button" class="passwordToggle" data-pass="loginPass">◉</button></div></div>
         <button class="btn btn-primary" type="submit">Ingresar al sistema</button>
-        <div class="loginHelp"><strong>Acceso protegido:</strong>SOLO PERSONAL AUTORIZADO</div>
+        <div class="loginHelp"><strong>Acceso protegido:</strong> PAGINA MONITOREADA LAS 24 HORAS DEL DIA</div>
       </form>
-      <div class="loginNote"><strong>.</strong></div>
+      <div class="loginNote"><strong>TE DESEO</strong>SUERTE EN LA BRIGADA</div>
     </div>
   </div>
 </section>
@@ -106,7 +107,7 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}[hidden]{display
   <aside class="sidebar">
     <div class="logo">
       <svg viewBox="0 0 96 96" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" x2="1"><stop stop-color="#d8a2b4"/><stop offset=".55" stop-color="#9a3d5a"/><stop offset="1" stop-color="#6c2038"/></linearGradient></defs><path d="M8 27h48l-8 14H3zM3 45h43l-8 14H0zM0 63h36l-8 14H0z" fill="url(#lg2)"/><g transform="translate(48 14)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24l8-8 9 9-8 8zM28 40l8-8 9 9-8 8zM12 56l8-8 9 9-8 8zM-4 40l8-8 9 9-8 8z"/><path d="M20 16l4-4c4-4 10-4 14 0l8 8c4 4 4 10 0 14l-3 3M36 48l-9 9c-4 4-10 4-14 0l-8-8c-4-4-4-10 0-14l3-3"/></g></svg>
-      <div><strong>Fuerza Generacional</strong><small>Brigadas de Salud</small><small>CFMM</small></div>
+      <div><strong>Fuerza Generacional</strong><small>Brigadas de Salud-CFMM</small></div>
     </div>
     <div id="navRoot"></div>
     <div class="sideUser"><strong id="sideName">—</strong><small id="sideRole">—</small></div>
@@ -190,7 +191,11 @@ const INVENTORY_HEADER_ALIASES=Object.freeze({
   concentration:['dosis concentracion','dosis y concentracion','concentracion','dosis','presentacion','potencia'],
   route:['via de administracion','via administracion','via','forma de administracion','ruta de administracion'],
   group:['grupo terapeutico','grupo farmacologico','grupo','categoria terapeutica','clasificacion terapeutica'],
-  quantity:['cantidad','existencia','existencias','stock','unidades','piezas','inventario','cantidad disponible']
+  quantity:['cantidad','existencia','existencias','stock','unidades','piezas','inventario','cantidad disponible'],
+  lot:['lote','numero de lote','num lote','batch','partida'],
+  expiry:['caducidad','vencimiento','vence','fecha de vencimiento','fecha caducidad'],
+  expiryMonth:['mes caducidad','mes de caducidad','mes vencimiento','mes de vencimiento','mes'],
+  expiryYear:['anio caducidad','año caducidad','anio vencimiento','año vencimiento','year','año']
 });
 const INVENTORY_REQUIRED_COLUMNS=['commercial','generic','concentration','quantity'];
 const INVENTORY_MAX_FILE_BYTES=25*1024*1024;
@@ -199,9 +204,9 @@ const SERVICES=['Medicina','Psicología','Fisioterapia','Cosmetología','Asesor�
 const STAFF_AREAS=['Medicina','Signos vitales','Fisioterapia','Cosmetología','Asesoría Jurídica','Vacunas','Psicología','Farmacia','Admisión'];
 const ROLES={
   superadmin:{label:'Superadministración',area:'*',p:['*']},
-  admin:{label:'Administración',area:'*',p:['dashboard','registro','signos','farmacia','base','personal','respaldo']},
-  admission:{label:'Admisión',area:'Admisión',p:['registro','base']},
-  student:{label:'Estudiantes / Internos',area:'Medicina',p:['dashboard','registro','signos','clinica','medicina','farmacia','base']},
+  admin:{label:'Administración',area:'*',p:['dashboard','registro','signos','farmacia','base','personal','respaldo','recetas']},
+  admission:{label:'Admisión',area:'Admisión',p:['registro','base','recetas']},
+  student:{label:'Estudiantes / Internos',area:'Medicina',p:['dashboard','registro','signos','clinica','medicina','farmacia','base','recetas']},
   medicine:{label:'Medicina',area:'Medicina',p:['dashboard','registro','signos','clinica','medicina','farmacia','base','historial','personal']},
   legal:{label:'Asesoría Jurídica',area:'Asesoría Jurídica',p:['dashboard','registro','juridico','base','historial']},
   psychology:{label:'Psicología',area:'Psicología',p:['dashboard','registro','signos','psicologia','base','historial']},
@@ -214,7 +219,7 @@ const STATUS={waiting:'En espera',in_service:'En atención',completed:'Finalizad
 const NAV=[
  ['Operación',[['dashboard','⌂','Panel general'],['registro','✚','Registro'],['signos','♥','Signos vitales'],['clinica','☷','Historia clínica'],['medicina','⚕','Medicina']]],
  ['Áreas',[['juridico','⚖','Asesoría jurídica'],['fisioterapia','♿','Fisioterapia'],['psicologia','◌','Psicología'],['vacunas','⟐','Vacunas'],['cosmetologia','✦','Cosmetología']]],
- ['Administración',[['farmacia','▣','Farmacia'],['base','▤','Base de datos'],['historial','◷','Historial'],['personal','♙','Personal'],['usuarios','⛨','Usuarios y perfiles'],['respaldo','⇅','Copia de seguridad'],['auditoria','≣','Auditoría']]]
+ ['Administración',[['farmacia','▣','Farmacia'],['recetas','✎','Recetas por surtir'],['base','▤','Base de datos'],['historial','◷','Historial'],['personal','♙','Personal'],['usuarios','⛨','Usuarios y perfiles'],['respaldo','⇅','Copia de seguridad'],['auditoria','≣','Auditoría']]]
 ];
 let state=defaultState(),user=null,currentView='dashboard',db=null,key=null,storageMode='pending',channel=null,saveTimer=null,cloudTimer=null,idleTimer=null,lastActivity=Date.now();
 let cloud={connected:false,connecting:false,unsubscribe:null,docRef:null,suppress:false,remoteRevision:0,lastError:'',lastCode:'',sdkReady:false,authReady:false,authWarning:'',lastSnapshotAt:null};
@@ -244,9 +249,114 @@ const dt=(v,sec=false)=>{if(!v)return'—';const d=new Date(v);return Number.isN
 const tm=v=>v?new Date(v).toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'}):'—';
 const initials=n=>String(n||'FG').split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase()||'FG';
 const strongPass=p=>p.length>=12&&/[a-z]/.test(p)&&/[A-Z]/.test(p)&&/\d/.test(p)&&/[^A-Za-z0-9]/.test(p);
-const patient=id=>state.patients.find(x=>x.id===id),visit=id=>state.visits.find(x=>x.id===id),person=id=>state.personnel.find(x=>x.id===id),med=id=>state.medicines.find(x=>x.id===id);
-function defaultState(){const n=new Date().toISOString();return{meta:{appVersion:APP_VERSION,organization:'Brigadas de Salud Fuerza Generacional',createdAt:n,updatedAt:n,revision:0,lastSavedAt:null,resetAt:null,resetId:null,tombstones:{medicines:{}},cloud:{enabled:true,projectId:'jornada-de-salud-mvcfg',path:FIREBASE_DOC_PATH,status:'connecting'}},users:[],personnel:[],patients:[],visits:[],medicines:[],audit:[],drafts:{}}}
-function normalizeState(v){const b=defaultState(),meta=v?.meta||{};return{...b,...(v||{}),meta:{...b.meta,...meta,tombstones:{...b.meta.tombstones,...(meta.tombstones||{}),medicines:{...b.meta.tombstones.medicines,...(meta.tombstones?.medicines||{})}},cloud:{...b.meta.cloud,...(meta.cloud||{})}},users:[],personnel:Array.isArray(v?.personnel)?v.personnel:[],patients:Array.isArray(v?.patients)?v.patients:[],visits:Array.isArray(v?.visits)?v.visits:[],medicines:Array.isArray(v?.medicines)?v.medicines:[],audit:Array.isArray(v?.audit)?v.audit:[],drafts:v?.drafts&&typeof v.drafts==='object'?v.drafts:{}}}
+const patient=id=>state.patients.find(x=>x.id===id),visit=id=>state.visits.find(x=>x.id===id),person=id=>state.personnel.find(x=>x.id===id),med=id=>state.medicines.find(x=>x.id===id),prescription=id=>state.prescriptions.find(x=>x.id===id);
+function defaultState(){const n=new Date().toISOString();return{meta:{appVersion:APP_VERSION,organization:'Brigadas de Salud Fuerza Generacional',createdAt:n,updatedAt:n,revision:0,lastSavedAt:null,resetAt:null,resetId:null,tombstones:{medicines:{}},cloud:{enabled:true,projectId:'jornada-de-salud-mvcfg',path:FIREBASE_DOC_PATH,status:'connecting'}},users:[],personnel:[],patients:[],visits:[],medicines:[],prescriptions:[],audit:[],drafts:{}}}
+function normalizeState(v){const b=defaultState(),meta=v?.meta||{};return{...b,...(v||{}),meta:{...b.meta,...meta,tombstones:{...b.meta.tombstones,...(meta.tombstones||{}),medicines:{...b.meta.tombstones.medicines,...(meta.tombstones?.medicines||{})}},cloud:{...b.meta.cloud,...(meta.cloud||{})}},users:[],personnel:Array.isArray(v?.personnel)?v.personnel:[],patients:Array.isArray(v?.patients)?v.patients:[],visits:Array.isArray(v?.visits)?v.visits:[],medicines:Array.isArray(v?.medicines)?v.medicines:[],prescriptions:Array.isArray(v?.prescriptions)?v.prescriptions:[],audit:Array.isArray(v?.audit)?v.audit:[],drafts:v?.drafts&&typeof v.drafts==='object'?v.drafts:{}}}
+
+function medicineLots(m){
+ if(!m)return[];
+ if(Array.isArray(m.lots)&&m.lots.length)return m.lots;
+ const qty=Math.max(0,Number(m.quantity)||0);
+ return qty?[{id:`lot_${m.id||id('lot')}`,expiryMonth:'',expiryYear:'',quantity:qty,createdAt:m.createdAt||iso(),updatedAt:m.updatedAt||iso()}]:[];
+}
+function medicineTotalQuantity(m){return medicineLots(m).reduce((sum,lot)=>sum+Math.max(0,Number(lot.quantity)||0),0)}
+function parseExpiryParts(lot={}){
+ const raw=[lot.expiryMonth,lot.expiryYear,lot.expiry].map(v=>String(v??'').trim());
+ let month=Number(lot.expiryMonth||0),year=Number(lot.expiryYear||0);
+ if((!month||!year)&&raw[2]){
+  const s=raw[2].replace(/\s+/g,'').replace(/[.]/g,'/').replace(/[-]/g,'/');
+  const m=s.match(/^(\d{1,2})\/(\d{2,4})$/)||s.match(/^(\d{4})\/(\d{1,2})$/);
+  if(m){
+   if(m[1].length===4){year=Number(m[1]);month=Number(m[2])}else{month=Number(m[1]);year=Number(m[2])}
+  }
+ }
+ if(year&&year<100)year+=2000;
+ return{month:month>0&&month<=12?month:null,year:year||null};
+}
+function expirySortValue(lot){
+ const {month,year}=parseExpiryParts(lot);
+ if(!month||!year)return Number.POSITIVE_INFINITY;
+ return new Date(year,month-1,1).getTime();
+}
+function formatExpiry(lot){
+ const {month,year}=parseExpiryParts(lot);
+ if(!month||!year)return 'Sin vencimiento';
+ return `${String(month).padStart(2,'0')}/${year}`;
+}
+function lotStatus(lot){
+ const {month,year}=parseExpiryParts(lot);
+ if(!month||!year)return 'vigente';
+ const end=new Date(year,month,0,23,59,59,999),diff=end-new Date();
+ const days=Math.floor(diff/86400000);
+ if(days<0)return 'caducado';
+ if(days<=30)return 'por caducar';
+ if(days<=90)return 'vigente';
+ return 'vigente';
+}
+function medicineIdentity(x){return [x.commercial,x.generic,x.concentration,x.route||'',x.group||''].map(norm).join('|')}
+function normalizeMedicineRecord(m){
+ if(!m)return m;
+ if(!Array.isArray(m.lots))m.lots=[];
+ if(!m.lots.length){
+  const qty=Math.max(0,Number(m.quantity)||0);
+  if(qty>0)m.lots=[{id:id('lot'),expiryMonth:'',expiryYear:'',quantity:qty,createdAt:m.createdAt||iso(),updatedAt:m.updatedAt||iso()}];
+ }
+ m.lots=m.lots.filter(l=>Number(l.quantity)>0).map(l=>({id:l.id||id('lot'),expiryMonth:l.expiryMonth||'',expiryYear:l.expiryYear||'',expiry:l.expiry||'',quantity:Math.max(0,Number(l.quantity)||0),createdAt:l.createdAt||iso(),updatedAt:l.updatedAt||iso()}));
+ m.quantity=medicineTotalQuantity(m);
+ return m;
+}
+function upsertMedicineLots(record,newLots){
+ const lots=[...medicineLots(record),...newLots.filter(l=>Number(l.quantity)>0)];
+ const merged=[];
+ for(const lot of lots){
+  const key=[parseExpiryParts(lot).month||'',parseExpiryParts(lot).year||'',norm(lot.expiry||'')].join('|');
+  const found=merged.find(x=>[parseExpiryParts(x).month||'',parseExpiryParts(x).year||'',norm(x.expiry||'')].join('|')===key);
+  if(found)found.quantity=Number(found.quantity||0)+Number(lot.quantity||0);
+  else merged.push({...lot});
+ }
+ merged.sort((a,b)=>expirySortValue(a)-expirySortValue(b)||String(a.id).localeCompare(String(b.id)));
+ record.lots=merged;
+ record.quantity=medicineTotalQuantity(record);
+ return record;
+}
+function medicineLotOptions(current='',search=''){
+ const q=norm(search);
+ const items=[];
+ for(const m of state.medicines){
+  const base=[m.commercial,m.generic,m.concentration,m.route,m.group].join(' ');
+  if(q&&!norm(base).includes(q))continue;
+  const lots=medicineLots(m).sort((a,b)=>expirySortValue(a)-expirySortValue(b));
+  for(const lot of lots){
+   const value=`${m.id}::${lot.id}`;
+   const isCurrent=value===current;
+   const qty=Math.max(0,Number(lot.quantity)||0);
+   if(!qty&& !isCurrent)continue;
+   items.push({
+    value,
+    label:`${m.commercial} · ${m.concentration} · ${formatExpiry(lot)} · ${qty}`,
+    sortKey:[expirySortValue(lot), norm(m.commercial), norm(m.generic), String(lot.id)]
+   });
+  }
+ }
+ items.sort((a,b)=>a.sortKey[0]-b.sortKey[0]||a.sortKey[1].localeCompare(b.sortKey[1],'es')||a.sortKey[2].localeCompare(b.sortKey[2],'es'));
+ return items;
+}
+function medicineSelectionLabel(value){
+ const [mid,lid]=String(value||'').split('::');
+ const m=med(mid);if(!m)return '—';
+ const lot=medicineLots(m).find(x=>x.id===lid)||medicineLots(m)[0];
+ return `${m.commercial} · ${m.concentration}${lot?` · ${formatExpiry(lot)}`:''}`;
+}
+function medicineLotFromValue(value){
+ const [medicineId,lotId]=String(value||'').split('::');
+ const medicine=med(medicineId);
+ if(!medicine)return null;
+ const lots=medicineLots(medicine);
+ const lot=lots.find(x=>x.id===lotId)||lots[0];
+ if(!lot)return null;
+ return{medicineId:medicine.id,lotId:lot.id,medicine,lot};
+}
+
 function can(p){const r=ROLES[user?.role];return !!r&&(r.p.includes('*')||r.p.includes(p))}
 function canManageInventory(){return user?.role==='superadmin'||user?.role==='admin'}
 function canViewFullDatabase(){return FULL_DATABASE_ROLES.has(user?.role)}
@@ -283,8 +393,12 @@ function viewsMarkup(){return `
 
 <section class="view" data-view="personal"><div class="viewHead"><div><div class="eyebrow">Equipo</div><h1>Personal de la brigada</h1><p>Registro, asignación por área y disponibilidad en tiempo real.</p></div></div><div class="grid g2"><div class="card"><div class="cardHead"><div><h2>Agregar personal</h2><p>La información se reutiliza en cada módulo.</p></div></div><form id="staffForm" class="grid"><input id="staffEdit" type="hidden"><div class="field"><label>Nombre completo *</label><input id="staffName" required></div><div class="field"><label>Cédula profesional</label><input id="staffLicense"></div><div class="field"><label>Escuela o universidad de procedencia</label><input id="staffSchool"></div><div class="field"><span>Áreas *</span><div id="areaChecks" class="checkGrid"></div></div><div class="actions"><button class="btn btn-primary" type="submit">Guardar personal</button><button id="cancelStaff" class="btn btn-ghost" type="button" hidden>Cancelar edición</button></div></form></div><div class="card"><div class="cardHead"><div><h2>Personal agregado</h2><p>Disponible u ocupado según la atención que tiene abierta.</p></div><span id="staffCount" class="chip">0</span></div><div id="staffAvailabilitySummary" class="availabilitySummary"></div><div id="staffList" class="queue"></div></div></div></section>
 
-<section class="view" data-view="farmacia"><div class="viewHead"><div><div class="eyebrow">Inventario</div><h1>Farmacia</h1><p>Ingreso, importación automática desde Excel, CSV, TSV o XML, búsqueda, edición, PDF y descuento automático.</p></div><div class="actions"><button id="previewInventoryPdf" class="btn btn-secondary" type="button">Visualizar PDF</button><button id="exportInventoryPdf" class="btn btn-primary" type="button">Descargar PDF</button><button id="exportInventoryXlsx" class="btn btn-ghost" type="button">Exportar XLSX</button><button id="exportInventoryXml" class="btn btn-ghost" type="button">Exportar XML</button></div></div><div id="pharmEntryCard" class="card"><div class="cardHead"><div><h2>Ingreso manual</h2><p>Agrega o edita un medicamento de forma individual.</p></div></div><form id="pharmForm" class="grid g3"><input id="medEdit" type="hidden"><div class="field"><label>Nombre comercial *</label><input id="commercial" required></div><div class="field"><label>Nombre genérico *</label><input id="generic" required></div><div class="field"><label>Dosis / concentración *</label><input id="concentration" required></div><div class="field"><label>Vía de administración</label><input id="route"></div><div class="field"><label>Grupo terapéutico</label><input id="group"></div><div class="field"><label>Cantidad *</label><input id="quantity" type="number" min="0" step="1" required></div><div class="actions all"><button class="btn btn-primary" type="submit">Guardar y almacenar</button><button id="cancelMed" class="btn btn-ghost" type="button" hidden>Cancelar edición</button></div></form></div><div class="card" style="margin-top:18px"><div class="cardHead"><div><h2>Importar medicamentos automáticamente</h2><p>Admite XLSX, XLS, CSV, TSV y XML. Detecta la tabla, la fila de encabezados y el orden de las columnas aunque cambien de posición, mayúsculas, acentos o nombres equivalentes.</p></div><button id="downloadInventoryTemplate" class="btn btn-secondary" type="button">Descargar plantilla XLSX</button></div><div id="inventoryDrop" class="dropZone"><strong>Selecciona o arrastra tu tabla de medicamentos</strong><p class="muted">El sistema ordena automáticamente: Nombre comercial, Nombre genérico, Dosis / concentración, Vía de administración, Grupo terapéutico y Cantidad.</p><input id="inventoryFile" type="file" accept=".xlsx,.xls,.csv,.tsv,.xml,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,text/csv,text/tab-separated-values,application/xml,text/xml"></div><div class="importToolbar" style="margin-top:12px"><div class="field" style="min-width:250px"><label>Cómo tratar medicamentos repetidos</label><select id="inventoryImportMode"><option value="sum">Sumar la cantidad al inventario</option><option value="replace">Reemplazar la cantidad existente</option><option value="new">Importar solamente medicamentos nuevos</option></select></div><button id="previewInventoryImport" class="btn btn-ghost" type="button">Revisar tabla</button><button id="importInventory" class="btn btn-primary" type="button" disabled>Importar y sincronizar</button></div><div id="inventoryImportStatus" class="importStatus"><strong>Sin archivo seleccionado</strong><span>La importación mostrará una vista previa antes de guardar.</span></div></div><div class="card" style="margin-top:18px"><div class="cardHead"><div><h2>Inventario existente</h2><p><span class="stock green"></span> 6 o más · <span class="stock yellow"></span> 1 a 5 · <span class="stock red"></span> 0</p></div><input id="pharmSearch" placeholder="Buscar medicamento..." style="max-width:280px"></div><div class="inventoryStats"><div class="inventoryStat"><span>Medicamentos</span><strong id="invTotal">0</strong></div><div class="inventoryStat"><span>Con existencia</span><strong id="invAvailable">0</strong></div><div class="inventoryStat"><span>Agotados</span><strong id="invEmpty">0</strong></div></div><div class="tableWrap"><table><thead><tr><th>Estado</th><th>Comercial</th><th>Genérico</th><th>Dosis</th><th>Vía</th><th>Grupo</th><th>Cantidad</th><th>Acciones</th></tr></thead><tbody id="pharmBody"></tbody></table></div></div></section>
 
+<section class="view" data-view="farmacia"><div class="viewHead"><div><div class="eyebrow">Inventario</div><h1>Farmacia</h1><p>Ingreso, lotes con fecha de vencimiento, importación automática desde Excel, CSV, TSV o XML, búsqueda, edición, PDF y descuento automático.</p></div><div class="actions"><button id="previewInventoryPdf" class="btn btn-secondary" type="button">Visualizar PDF</button><button id="exportInventoryPdf" class="btn btn-primary" type="button">Descargar PDF</button><button id="exportInventoryXlsx" class="btn btn-ghost" type="button">Exportar XLSX</button><button id="exportInventoryXml" class="btn btn-ghost" type="button">Exportar XML</button></div></div><div id="pharmEntryCard" class="card"><div class="cardHead"><div><h2>Ingreso manual</h2><p>Agrega o edita un medicamento y tantos lotes como necesites.</p></div></div><form id="pharmForm" class="grid g3"><input id="medEdit" type="hidden"><div class="field"><label>Nombre comercial *</label><input id="commercial" required></div><div class="field"><label>Nombre genérico *</label><input id="generic" required></div><div class="field"><label>Dosis / concentración *</label><input id="concentration" required></div><div class="field"><label>Vía de administración</label><input id="route"></div><div class="field"><label>Grupo terapéutico</label><input id="group"></div><div class="field all lotManager"><label>Lotes y vencimientos *</label><div id="lotLines" class="lotRows"></div><div class="actions" style="margin-top:10px"><button id="addLotRow" class="btn btn-secondary btn-sm" type="button">+ Agregar lote</button><button id="resetLotRows" class="btn btn-ghost btn-sm" type="button">Restablecer lote único</button></div><div class="lotHint">Cada lote guarda mes, año y cantidad. El inventario total es la suma de todos los lotes.</div></div><div class="actions all"><button class="btn btn-primary" type="submit">Guardar y almacenar</button><button id="cancelMed" class="btn btn-ghost" type="button" hidden>Cancelar edición</button></div></form></div><div class="card" style="margin-top:18px"><div class="cardHead"><div><h2>Importar medicamentos automáticamente</h2><p>Admite XLSX, XLS, CSV, TSV y XML. Detecta la tabla, la fila de encabezados, los lotes y el orden de las columnas aunque cambien de posición, mayúsculas, acentos o nombres equivalentes.</p></div><button id="downloadInventoryTemplate" class="btn btn-secondary" type="button">Descargar plantilla XLSX</button></div><div id="inventoryDrop" class="dropZone"><strong>Selecciona o arrastra tu tabla de medicamentos</strong><p class="muted">El sistema ordena automáticamente: Nombre comercial, Nombre genérico, Dosis / concentración, Vía de administración, Grupo terapéutico, Lote, Mes, Año y Cantidad.</p><input id="inventoryFile" type="file" accept=".xlsx,.xls,.csv,.tsv,.xml,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,text/csv,text/tab-separated-values,application/xml,text/xml"></div><div class="importToolbar" style="margin-top:12px"><div class="field" style="min-width:250px"><label>Cómo tratar medicamentos repetidos</label><select id="inventoryImportMode"><option value="sum">Sumar la cantidad al inventario</option><option value="replace">Reemplazar la cantidad existente</option><option value="new">Importar solamente medicamentos nuevos</option></select></div><button id="previewInventoryImport" class="btn btn-ghost" type="button">Revisar tabla</button><button id="importInventory" class="btn btn-primary" type="button" disabled>Importar y sincronizar</button></div><div id="inventoryImportStatus" class="importStatus"><strong>Sin archivo seleccionado</strong><span>La importación mostrará una vista previa antes de guardar.</span></div></div><div class="card" style="margin-top:18px"><div class="cardHead"><div><h2>Inventario existente</h2><p><span class="stock green"></span> 6 o más · <span class="stock yellow"></span> 1 a 5 · <span class="stock red"></span> 0</p></div><input id="pharmSearch" placeholder="Buscar medicamento..." style="max-width:280px"></div><div class="inventoryStats"><div class="inventoryStat"><span>Medicamentos</span><strong id="invTotal">0</strong></div><div class="inventoryStat"><span>Con existencia</span><strong id="invAvailable">0</strong></div><div class="inventoryStat"><span>Agotados</span><strong id="invEmpty">0</strong></div></div><div class="tableWrap"><table><thead><tr><th>Estado</th><th>Comercial</th><th>Genérico</th><th>Dosis</th><th>Vía</th><th>Grupo</th><th>Lotes / vencimiento</th><th>Cantidad</th><th>Acciones</th></tr></thead><tbody id="pharmBody"></tbody></table></div></div></section>
+
+
+
+<section class="view" data-view="recetas"><div class="viewHead"><div><div class="eyebrow">Farmacia</div><h1>Recetas por surtir</h1><p>Visible para Internos y Admisión. Muestra el paciente, los medicamentos y la fecha de vencimiento para surtido y control.</p></div><div class="stats" style="margin:0;grid-template-columns:repeat(3,minmax(0,1fr));max-width:520px"><div class="stat"><span>Pendientes</span><strong id="rxPendingCount">0</strong><small>por surtir</small></div><div class="stat"><span>Surtidas</span><strong id="rxDoneCount">0</strong><small>entregadas</small></div><div class="stat"><span>Vencidas</span><strong id="rxExpiredCount">0</strong><small>requieren revisión</small></div></div></div><div class="card"><div class="cardHead"><div><h2>Recetas pendientes</h2><p>El surtido descuenta del inventario en farmacia y registra el lote utilizado.</p></div><button id="refreshRx" class="btn btn-ghost" type="button">Actualizar</button></div><div id="rxGrid" class="rxGrid"></div></div></section>
 <section class="view" data-view="base"><div class="viewHead"><div><div class="eyebrow">Control central</div><h1>Base de datos</h1><p>Exportación JSON para todos los perfiles y herramientas clínicas según autorización.</p></div><div id="databaseFullTools" class="actions databaseFull"><button id="previewDbPdf" class="btn btn-secondary">Visualizar PDF</button><button id="exportDb" class="btn btn-primary">Descargar PDF horizontal</button><button id="saveDb" class="btn btn-ghost">Guardar datos</button></div></div><div id="databaseJsonOnlyNote" class="note databaseModeNote" hidden>Tu perfil tiene acceso únicamente a una exportación JSON limitada a la información autorizada. No se muestran expedientes ni datos de otras áreas.</div><div class="card jsonExportCard"><div class="cardHead"><div><h2>Exportar base autorizada a JSON</h2><p>Genera un archivo estructurado sin usuarios, contraseñas, configuración de Firebase, auditoría ni borradores. El contenido se limita al alcance de tu perfil.</p></div><button id="exportDatabaseJson" class="btn btn-primary" type="button">Exportar JSON</button></div><div class="protectedNotice">Antes de descargar se solicitará la contraseña de la cuenta que tiene la sesión abierta.</div></div><div id="databaseFullContent" class="card databaseFull" style="margin-top:18px"><div class="grid g3" style="margin-bottom:16px"><div class="field"><label>Buscar</label><input id="dbSearch" placeholder="Nombre, teléfono, localidad..."></div><div class="field"><label>Área</label><select id="dbService"></select></div><div class="field"><label>Fecha</label><input id="dbDate" type="date"></div></div><div class="tableWrap"><table><thead><tr><th>Fecha y hora</th><th>Beneficiario</th><th>Teléfono</th><th>Localidad</th><th>Domicilio</th><th>Área</th><th id="histHead">Ver historial</th></tr></thead><tbody id="dbBody"></tbody></table></div></div></section>
 
 <section class="view" data-view="historial"><div class="viewHead"><div><div class="eyebrow">Expedientes</div><h1>Historial</h1><p>Búsqueda, visualización y PDF individual.</p></div></div><div class="card" style="margin-bottom:18px"><div class="grid g3"><div class="field span2"><label>Buscar persona</label><input id="histSearch"></div><div class="field"><label>Área</label><select id="histService"></select></div></div></div><div id="histCards" class="historyGrid"></div></section>
@@ -336,10 +450,10 @@ async function initializeStorage(){
  try{
   db=await openLocalDatabase();
   let stored=await idbGet('keys','main-aes');
-  if(stored instanceof CryptoKey){key=stored}
+  if(isCryptoKeyLike(stored)){key=stored}
   else{
    key=await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt']);
-   await idbPut('keys','main-aes',key);
+   try{await idbPut('keys','main-aes',key)}catch(_){ }
   }
   storageMode='indexeddb';
   const packed=await idbGet('secure',STATE_KEY);
@@ -349,7 +463,8 @@ async function initializeStorage(){
   storageMode='localstorage';
   let raw=localStorage.getItem('fg_key_v1');
   if(!raw){const bytes=crypto.getRandomValues(new Uint8Array(32));raw=bytesToB64(bytes);localStorage.setItem('fg_key_v1',raw)}
-  key=await crypto.subtle.importKey('raw',b64ToBytes(raw),{name:'AES-GCM'},false,['encrypt','decrypt']);
+  try{key=await crypto.subtle.importKey('raw',b64ToBytes(raw),{name:'AES-GCM'},false,['encrypt','decrypt'])}
+  catch(_){key=await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
   const packed=localStorage.getItem(FALLBACK_KEY);
   if(packed){try{state=normalizeState(JSON.parse(await decryptObject(JSON.parse(packed),key)))}catch(err){console.error(err);state=defaultState()}}
  }
@@ -357,11 +472,13 @@ async function initializeStorage(){
  updateStorageStatus();
 }
 async function encryptObject(text,cryptoKey){
+ if(!isCryptoKeyLike(cryptoKey))cryptoKey=await ensureStorageKey();
  const iv=crypto.getRandomValues(new Uint8Array(12));
  const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},cryptoKey,textBytes(text));
  return{v:1,alg:'AES-GCM',iv:bytesToB64(iv),data:bytesToB64(new Uint8Array(data))};
 }
 async function decryptObject(packed,cryptoKey){
+ if(!isCryptoKeyLike(cryptoKey))cryptoKey=await ensureStorageKey();
  const out=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBytes(packed.iv)},cryptoKey,b64ToBytes(packed.data));
  return bytesText(new Uint8Array(out));
 }
@@ -411,6 +528,7 @@ function formatBytes(n){if(n<1024)return `${n} B`;if(n<1048576)return `${(n/1024
 
 async function persistState({broadcast=true,pushCloud=true,bump=true}={}){
  try{
+  await ensureStorageKey();
   if(bump){state.meta.revision=(Number(state.meta.revision)||0)+1;state.meta.updatedAt=iso()}
   state.meta.lastSavedAt=iso();
   const packed=await encryptObject(JSON.stringify(state),key);
@@ -653,17 +771,86 @@ function renderStaff(){
  if($('#staffAvailabilitySummary'))$('#staffAvailabilitySummary').innerHTML=`<span class="status available">${freeCount} disponible${freeCount===1?'':'s'}</span><span class="status busy">${busyCount} ocupado${busyCount===1?'':'s'}</span>`;
  $('#staffList').innerHTML=state.personnel.length?state.personnel.map(x=>{const busy=staffBusyInfo(x.id),inactive=x.active===false;return `<div class="queueItem"><div class="${busy?'staffBusyDetail':''}"><strong>${esc(x.name)}</strong><small>${esc((x.areas||[]).join(' · ')||'Sin área')}${x.license?` · Céd. ${esc(x.license)}`:''}</small>${busy?`<small><strong>Atendiendo:</strong> ${esc(busy.patientName)} · ${esc(busy.area)} · desde ${esc(tm(busy.startedAt))}</small>`:''}</div><div class="actions"><span class="status ${inactive?'cancelled':busy?'busy':'available'}">${inactive?'Inactivo':busy?'Ocupado':'Disponible'}</span>${busy&&(user?.role==='superadmin'||user?.role==='admin')?`<button class="btn btn-sm btn-secondary" data-release-staff="${x.id}">Liberar</button>`:''}<button class="btn btn-sm btn-secondary" data-edit-staff="${x.id}">Editar</button><button class="btn btn-sm btn-ghost" data-toggle-staff="${x.id}">${inactive?'Activar':'Desactivar'}</button></div></div>`}).join(''):`<div class="empty">Aún no hay personal registrado.</div>`;
 }
+
 function stockClass(q){return Number(q)>=6?'green':Number(q)>0?'yellow':'red'}
+function lotSummaryHtml(m){
+ const lots=medicineLots(m).sort((a,b)=>expirySortValue(a)-expirySortValue(b));
+ if(!lots.length)return '<span class="muted">Sin lotes</span>';
+ const first=lots[0],status=lotStatus(first),cls=status==='caducado'?'expiryBad':status==='por caducar'?'expiryWarn':'expiryOk';
+ const extra=lots.length>1?` · ${lots.length} lotes`:'';
+ return `<span class="${cls}">${esc(formatExpiry(first))}</span>${extra}<br><small>${esc(status)}</small>`;
+}
+function updatePharmacyLotTotals(){
+ const rows=$$('.lotRow');if(!rows.length)return;
+ let total=0;for(const row of rows)total+=Math.max(0,Number($('input[name="lotQty"]',row)?.value)||0);
+ if($('#quantity'))$('#quantity').value=total||'';
+}
 function renderPharmacy(){
  const q=norm($('#pharmSearch')?.value||'');
- const list=state.medicines.filter(m=>!q||norm([m.commercial,m.generic,m.concentration,m.group].join(' ')).includes(q)).sort((a,b)=>a.commercial.localeCompare(b.commercial,'es'));
- $('#pharmBody').innerHTML=list.length?list.map(m=>`<tr><td><span class="stock ${stockClass(m.quantity)}"></span></td><td><strong>${esc(m.commercial)}</strong></td><td>${esc(m.generic)}</td><td>${esc(m.concentration)}</td><td>${esc(m.route||'—')}</td><td>${esc(m.group||'—')}</td><td><strong>${Number(m.quantity)||0}</strong></td><td>${canManageInventory()?`<div class="actions"><button class="btn btn-sm btn-secondary" data-edit-med="${m.id}">Editar</button><button class="btn btn-sm btn-delete" data-delete-med="${m.id}">Eliminar</button></div>`:'<span class="muted">Solo lectura</span>'}</td></tr>`).join(''):`<tr><td colspan="8" class="empty">No hay medicamentos.</td></tr>`;
+ const list=state.medicines.filter(m=>!q||norm([m.commercial,m.generic,m.concentration,m.group,medicineLots(m).map(l=>formatExpiry(l)).join(' ')] .join(' ')).includes(q)).sort((a,b)=>a.commercial.localeCompare(b.commercial,'es'));
+ $('#pharmBody').innerHTML=list.length?list.map(m=>`<tr><td><span class="stock ${stockClass(m.quantity)}"></span></td><td><strong>${esc(m.commercial)}</strong><br><small>${esc(medicineLots(m).length)} lote${medicineLots(m).length===1?'':'s'}</small></td><td>${esc(m.generic)}</td><td>${esc(m.concentration)}</td><td>${esc(m.route||'—')}</td><td>${esc(m.group||'—')}</td><td>${lotSummaryHtml(m)}</td><td><strong>${Number(m.quantity)||0}</strong></td><td>${canManageInventory()?`<div class="actions"><button class="btn btn-sm btn-secondary" data-edit-med="${m.id}">Editar</button><button class="btn btn-sm btn-delete" data-delete-med="${m.id}">Eliminar</button></div>`:'<span class="muted">Solo lectura</span>'}</td></tr>`).join(''):`<tr><td colspan="9" class="empty">No hay medicamentos.</td></tr>`;
  if($('#invTotal'))$('#invTotal').textContent=state.medicines.length;
  if($('#invAvailable'))$('#invAvailable').textContent=state.medicines.filter(m=>Number(m.quantity)>0).length;
  if($('#invEmpty'))$('#invEmpty').textContent=state.medicines.filter(m=>Number(m.quantity)<=0).length;
  refreshMedicineOptions();
+ if($('#rxPendingCount'))renderRecetas();
 }
+
+function rxStatusLabel(rx){return rx.status==='surtida'?'Surtida':rx.status==='cancelada'?'Cancelada':'Pendiente'}
+function rxExpiryClass(item){
+ const medRef=med(item.medicineId),lot=medRef?.lots?.find(l=>l.id===item.lotId)||medRef?.lots?.[0];
+ if(!lot)return 'expiryOk';
+ const s=lotStatus(lot);
+ return s==='caducado'?'expiryBad':s==='por caducar'?'expiryWarn':'expiryOk';
+}
+function renderRecetas(){
+ const box=$('#rxGrid');if(!box)return;
+ const list=[...(state.prescriptions||[])].sort((a,b)=>new Date(b.createdAt)-new Date(a.createdAt));
+ const pending=list.filter(x=>x.status==='pending');
+ const done=list.filter(x=>x.status==='surtida');
+ const expired=pending.filter(rx=>rx.items.some(it=>{const medRef=med(it.medicineId),lot=medRef?.lots?.find(l=>l.id===it.lotId)||medRef?.lots?.[0];return lot&&lotStatus(lot)==='caducado'}));
+ if($('#rxPendingCount'))$('#rxPendingCount').textContent=pending.length;
+ if($('#rxDoneCount'))$('#rxDoneCount').textContent=done.length;
+ if($('#rxExpiredCount'))$('#rxExpiredCount').textContent=expired.length;
+ box.innerHTML=list.length?list.map(rx=>{const p=patient(rx.patientId);return `<article class="rxCard"><div class="queueHead"><div><strong>${esc(p?.name||rx.patientName||'Sin paciente')}</strong><small>${esc(rx.service||'Medicina')} · ${esc(dt(rx.createdAt,true))}</small></div><span class="status ${rx.status==='pending'?'waiting':rx.status==='surtida'?'completed':'cancelled'}">${esc(rxStatusLabel(rx))}</span></div><div class="rxMeta"><span class="chip">${esc(rx.doctorName||'Sin médico')}</span><span class="chip">${rx.items.length} medicamento${rx.items.length===1?'':'s'}</span></div><div class="rxMedList">${rx.items.map(it=>{const medRef=med(it.medicineId),lot=medRef?.lots?.find(l=>l.id===it.lotId)||medRef?.lots?.[0],cls=rxExpiryClass(it),expiry=lot?formatExpiry(lot):'Sin vencimiento';return `<div class="rxMed"><strong>${esc(medRef?.commercial||it.medicineName||'Medicamento')}</strong><br><small>${esc(it.dose||'—')} · Cantidad ${esc(it.quantity)}</small><br><small class="${cls}">Lote: ${esc(lot?.id||'—')} · Vence ${esc(expiry)} · Existencia lote: ${esc(lot?Number(lot.quantity)||0:'—')}</small></div>`}).join('')}</div><div class="rxActions">${rx.status==='pending'?`<button class="btn btn-primary btn-sm" data-surtir-rx="${rx.id}">Surtir</button><button class="btn btn-ghost btn-sm" data-cancel-rx="${rx.id}">Cancelar</button>`:`<span class="muted">Actualizada por ${esc(rx.surtiedBy||rx.cancelledBy||'—')}</span>`}</div></article>`}).join(''):`<div class="empty">No hay recetas por surtir.</div>`;
+}
+function validateMedicineAvailability(lines){
+ for(const line of lines){
+  const ref=medicineLotFromValue(`${line.medicineId}::${line.lotId}`);if(!ref)throw new Error(`El medicamento ${line.medicineName||line.medicineId} ya no está disponible.`);
+  if(Number(ref.lot.quantity)<Number(line.quantity))throw new Error(`Existencia insuficiente de ${ref.medicine.commercial} en el lote ${ref.lot.id}. Disponible: ${Number(ref.lot.quantity)||0}.`);
+ }
+}
+function consumeMedicineLots(lines){
+ for(const line of lines){
+  const ref=medicineLotFromValue(`${line.medicineId}::${line.lotId}`);if(!ref)throw new Error(`El medicamento ${line.medicineName||line.medicineId} ya no está disponible.`);
+  const qty=Number(line.quantity)||0;
+  if(Number(ref.lot.quantity)<qty)throw new Error(`Existencia insuficiente de ${ref.medicine.commercial} en el lote ${ref.lot.id}.`);
+  ref.lot.quantity=Number(ref.lot.quantity)-qty;
+  ref.lot.updatedAt=iso();
+  ref.medicine.quantity=medicineTotalQuantity(ref.medicine);
+  if(ref.medicine.quantity<=0&&ref.medicine.lots.length===0)ref.medicine.quantity=0;
+ }
+}
+async function surtirPrescription(rxId){
+ if(!can('recetas'))return toast('Acceso restringido','','error');
+ const rx=prescription(rxId);if(!rx)return;
+ if(rx.status!=='pending')return toast('Receta ya procesada','','error');
+ try{
+  consumeMedicineLots(rx.items);
+  rx.status='surtida';rx.surtiedAt=iso();rx.surtiedBy=user?.username||'—';rx.updatedAt=iso();
+  addAudit('RECETA SURTIDA',`${rx.patientName||patient(rx.patientId)?.name||'Paciente'} · ${rx.items.length} medicamento(s)`);
+  await persistState();renderPharmacy();renderRecetas();refreshMedicineOptions();toast('Receta surtida','Inventario actualizado.');
+ }catch(err){toast('No se pudo surtir',err.message,'error',6000)}
+}
+async function cancelPrescription(rxId){
+ const rx=prescription(rxId);if(!rx)return;
+ if(!await ask('Cancelar receta',`¿Cancelar la receta de ${rx.patientName||'este paciente'}?`,'Cancelar',true))return;
+ rx.status='cancelada';rx.cancelledAt=iso();rx.cancelledBy=user?.username||'—';rx.updatedAt=iso();
+ addAudit('RECETA CANCELADA',`${rx.patientName||patient(rx.patientId)?.name||'Paciente'}`);await persistState();renderRecetas();toast('Receta cancelada','','info');
+}
+
 function filteredPatients(searchId,serviceId,dateId){
+
  const q=norm($(searchId)?.value||''),service=$(serviceId)?.value||'',date=$(dateId)?.value||'';
  return state.patients.filter(p=>{
   const v=latestVisit(p.id);
@@ -698,25 +885,41 @@ function renderAudit(){
 }
 function renderAll(){
  if(!$('#views').innerHTML)return;
- populateSelectors();renderDashboard();renderQueue();renderStaff();renderPharmacy();renderDatabase();renderHistory();renderRoleOptions();renderUsers();renderAudit();updateStorageStatus();applyPermissions();renderCloudConfig();
+ populateSelectors();renderDashboard();renderQueue();renderStaff();renderPharmacy();renderRecetas();renderDatabase();renderHistory();renderRoleOptions();renderUsers();renderAudit();updateStorageStatus();applyPermissions();renderCloudConfig();
  updateMedicineContext();updateDoctorInfo();updateSecurityWatermark();
 }
 function updateLineMedicineOptions(line){
- const sel=$('.medSelect',line),search=$('.medSearch',line),current=sel.value,q=norm(search?.value||'');
- const list=state.medicines.filter(m=>(Number(m.quantity)>0||m.id===current)&&(!q||norm([m.commercial,m.generic,m.concentration,m.group].join(' ')).includes(q)));
- sel.innerHTML=`<option value="">Seleccionar medicamento</option>${list.map(m=>`<option value="${m.id}">${esc(m.commercial)} · ${esc(m.concentration)} (${Number(m.quantity)||0})</option>`).join('')}`;
- if(current&&list.some(m=>m.id===current))sel.value=current;
+ const sel=$('.medSelect',line),search=$('.medSearch',line),current=sel?.value||'',q=norm(search?.value||'');
+ const items=medicineLotOptions(current,q);
+ sel.innerHTML=`<option value="">Seleccionar medicamento</option>${items.map(x=>`<option value="${esc(x.value)}">${esc(x.label)}</option>`).join('')}`;
+ if(current&&items.some(x=>x.value===current))sel.value=current;
 }
 function refreshMedicineOptions(){$$('.medLine').forEach(updateLineMedicineOptions)}
 function medLineHtml(prefix='med'){
- return `<div class="medLine"><div class="field"><label>Buscar en inventario</label><input class="medSearch" type="search" placeholder="🔎 Nombre o grupo"></div><div class="field"><label>Medicamento</label><select class="medSelect" name="${prefix}Id"><option value="">Seleccionar medicamento</option></select></div><div class="field"><label>Dosis e indicaciones</label><input name="${prefix}Dose" placeholder="Ej. 1 tableta cada 8 h"></div><div class="field"><label>Cantidad</label><input name="${prefix}Qty" type="number" min="1" step="1" value="1"></div><button class="btn btn-sm btn-ghost removeMedLine" type="button">Quitar</button></div>`;
+ return `<div class="medLine"><div class="field"><label>Buscar en inventario</label><input class="medSearch" type="search" placeholder="🔎 Nombre, grupo o lote"></div><div class="field"><label>Medicamento / lote</label><select class="medSelect" name="${prefix}Lot"><option value="">Seleccionar medicamento</option></select></div><div class="field"><label>Dosis e indicaciones</label><input name="${prefix}Dose" placeholder="Ej. 1 tableta cada 8 h"></div><div class="field"><label>Cantidad</label><input name="${prefix}Qty" type="number" min="1" step="1" value="1"></div><button class="btn btn-sm btn-ghost removeMedLine" type="button">Quitar</button></div>`;
 }
-function resetMedLines(){if($('#medLines')){$('#medLines').innerHTML=medLineHtml('medicine');refreshMedicineOptions()}}
-function resetCosLines(){if($('#cosMedLines')){$('#cosMedLines').innerHTML=medLineHtml('cosmedicine');refreshMedicineOptions()}}
+function resetMedLines(){if($('#medLines')){$('#medLines').innerHTML=medLineHtml('medicine');refreshMedicineOptions();updatePharmacyLotTotals()}}
+function resetCosLines(){if($('#cosMedLines')){$('#cosMedLines').innerHTML=medLineHtml('cosmedicine');refreshMedicineOptions();updatePharmacyLotTotals()}}
 function medicineLines(container){
- return $$('.medLine',container).map(line=>{const medicineId=$('.medSelect',line)?.value||'';return{medicineId,dose:$('input[name$="Dose"]',line)?.value.trim()||'',quantity:Math.max(1,Number($('input[name$="Qty"]',line)?.value)||1)}}).filter(x=>x.medicineId);
+ return $$('.medLine',container).map(line=>{
+  const value=$('.medSelect',line)?.value||'';
+  const ref=medicineLotFromValue(value);
+  if(!ref)return null;
+  return{
+   medicineId:ref.medicineId,
+   lotId:ref.lotId,
+   medicineName:ref.medicine.commercial,
+   medicineLabel:ref.medicine.commercial,
+   lotLabel:formatExpiry(ref.lot),
+   lotExpiryMonth:parseExpiryParts(ref.lot).month,
+   lotExpiryYear:parseExpiryParts(ref.lot).year,
+   dose:$('input[name$="Dose"]',line)?.value.trim()||'',
+   quantity:Math.max(1,Number($('input[name$="Qty"]',line)?.value)||1)
+  };
+ }).filter(Boolean);
 }
 function renderVitalsSummary(v){
+
  const x=v?.vitals||{};const items=[['Tensión',x.bloodPressure],['F. cardiaca',x.heartRate],['F. respiratoria',x.respiratoryRate],['Temperatura',x.temperature],['Glucosa',x.glucose],['SpO₂',x.spo2],['Peso',x.weight],['Talla',x.height]];
  return items.map(([a,b])=>`<div class="vital"><span>${a}</span><strong>${esc(safe(b))}</strong></div>`).join('');
 }
@@ -797,14 +1000,16 @@ function saveMedicine(makePdf=false){
  const pid=$('#medPatient').value,v=latestVisit(pid,'Medicina')||latestVisit(pid);if(!v)return toast('Atención no encontrada','','error');
  const lines=medicineLines($('#medLines'));
  try{
+  validateMedicineAvailability(lines);
   const previous=v.medical?.medications||[];
-  if(v.medical?.inventoryApplied){for(const x of previous){const m=med(x.medicineId);if(m)m.quantity=Number(m.quantity)+Number(x.quantity||0)}}
-  validateAndConsume(lines);
-  v.medical={staffId:$('#medStaff').value,diagnosis:$('#diagnosis').value.trim(),treatment:$('#treatment').value.trim(),generalRecommendations:$('#generalRec').value.trim(),medications:lines,attendedAt:iso(),inventoryApplied:true};
+  v.medical={staffId:$('#medStaff').value,diagnosis:$('#diagnosis').value.trim(),treatment:$('#treatment').value.trim(),generalRecommendations:$('#generalRec').value.trim(),medications:lines.map(x=>({medicineId:x.medicineId,lotId:x.lotId,medicineName:x.medicineName,lotLabel:x.lotLabel,dose:x.dose,quantity:x.quantity})),attendedAt:iso(),inventoryApplied:false,rxId:id('rx')};
+  const rx={id:v.medical.rxId,patientId:pid,patientName:patient(pid)?.name||'Paciente',visitId:v.id,service:'Medicina',doctorId:$('#medStaff').value,doctorName:person($('#medStaff').value)?.name||'—',createdAt:iso(),updatedAt:iso(),status:'pending',items:lines.map(x=>({medicineId:x.medicineId,lotId:x.lotId,medicineName:x.medicineName,lotLabel:x.lotLabel,dose:x.dose,quantity:x.quantity,lotExpiryMonth:x.lotExpiryMonth||'',lotExpiryYear:x.lotExpiryYear||''}))};
+  state.prescriptions.push(rx);
   releaseAllAssignments(v);v.status='completed';v.completedAt=iso();v.updatedAt=iso();state.drafts['medicine']='';
-  commit('CONSULTA MÉDICA FINALIZADA',`${patient(pid)?.name||''} · ${lines.length} medicamento(s)`);
-  toast('Consulta guardada','El inventario fue actualizado.');
+  commit('RECETA GENERADA',`${patient(pid)?.name||''} · ${lines.length} medicamento(s)`);
+  toast('Receta guardada','Quedó en la pestaña Recetas por surtir.');
   if(makePdf)exportPatientPDF(pid,v.id,true);
+  renderRecetas();
  }catch(err){toast('No se pudo guardar',err.message,'error')}
 }
 function specialtyDraftKey(form){return `draft:${form.dataset.specialty}:${form.querySelector('[name="patientId"]')?.value||'sin-paciente'}`}
@@ -834,6 +1039,29 @@ function autosaveSpecialty(form){
  $('.draftStatus',form.closest('.special')).textContent=`Borrador guardado · ${tm(d._savedAt)}`;
  scheduleSave('Autoguardando...',false);
 }
+
+function lotRowHtml(lot={}){
+ const month=lot.expiryMonth||parseExpiryParts(lot).month||'';
+ const year=lot.expiryYear||parseExpiryParts(lot).year||'';
+ return `<div class="lotRow" data-lot-id="${esc(lot.id||'')}"><div class="field"><label>Mes de vencimiento</label><input type="number" min="1" max="12" name="lotMonth" value="${esc(month)}" placeholder="1-12"></div><div class="field"><label>Año de vencimiento</label><input type="number" min="2024" max="2100" name="lotYear" value="${esc(year)}" placeholder="2026"></div><div class="field"><label>Cantidad del lote</label><input type="number" min="0" step="1" name="lotQty" value="${esc(lot.quantity||'')}" placeholder="0"></div><button class="btn btn-sm btn-ghost removeLotRow" type="button">Quitar</button></div>`;
+}
+function renderLotRows(lots=[]){
+ const box=$('#lotLines');if(!box)return;
+ box.innerHTML=(lots.length?lots:[{}]).map(lot=>lotRowHtml(lot)).join('');
+ updatePharmacyLotTotals();
+}
+function collectLotRows(){
+ return $$('#lotLines .lotRow').map(row=>({
+  expiryMonth:Math.max(1,Math.min(12,Number($('input[name="lotMonth"]',row)?.value)||0))||'',
+  expiryYear:Math.max(0,Number($('input[name="lotYear"]',row)?.value)||0)||'',
+  quantity:Math.max(0,Number($('input[name="lotQty"]',row)?.value)||0),
+  id:row.dataset.lotId||id('lot')
+ })).filter(l=>l.quantity>0);
+}
+function appendLotRow(lot={}){const box=$('#lotLines');if(!box)return;box.insertAdjacentHTML('beforeend',lotRowHtml(lot));updatePharmacyLotTotals()}
+function resetLotRows(medicine=null){renderLotRows(medicine?medicineLots(medicine):[{}]);}
+function lotEntriesSummary(lots=[]){return lots.map(l=>`${formatExpiry(l)} · ${Number(l.quantity)||0}`).join(' · ')||'Sin lotes'}
+
 function handleStaff(e){
  e.preventDefault();const areas=$$('input[name="staffArea"]:checked').map(x=>x.value);if(!areas.length)return toast('Selecciona al menos un área','','error');
  const edit=$('#staffEdit').value,record=edit?person(edit):null,data={name:$('#staffName').value.trim(),license:$('#staffLicense').value.trim(),school:$('#staffSchool').value.trim(),areas,active:record?.active!==false,updatedAt:iso()};
@@ -847,17 +1075,29 @@ function editStaff(staffId){
 function resetStaffForm(){$('#staffForm').reset();$('#staffEdit').value='';$('#cancelStaff').hidden=true}
 function toggleStaff(staffId){const x=person(staffId);if(!x)return;x.active=x.active===false;commit(x.active?'PERSONAL ACTIVADO':'PERSONAL DESACTIVADO',x.name)}
 function handlePharmacy(e){
- e.preventDefault();if(!canManageInventory())return toast('Acceso restringido','Solo administración puede modificar el inventario.','error');const edit=$('#medEdit').value,record=edit?med(edit):null,data={commercial:$('#commercial').value.trim(),generic:$('#generic').value.trim(),concentration:$('#concentration').value.trim(),route:$('#route').value.trim(),group:$('#group').value.trim(),quantity:Math.max(0,Number($('#quantity').value)||0),updatedAt:iso()};
- if(record)Object.assign(record,data);else state.medicines.push({id:id('med'),...data,createdAt:iso()});
- commit(record?'MEDICAMENTO ACTUALIZADO':'MEDICAMENTO INGRESADO',`${data.commercial} · ${data.quantity}`);resetPharmForm();toast('Inventario actualizado');
+ e.preventDefault();if(!canManageInventory())return toast('Acceso restringido','Solo administración puede modificar el inventario.','error');
+ const edit=$('#medEdit').value,record=edit?med(edit):null;
+ const data={commercial:$('#commercial').value.trim(),generic:$('#generic').value.trim(),concentration:$('#concentration').value.trim(),route:$('#route').value.trim(),group:$('#group').value.trim(),updatedAt:iso()};
+ const lots=collectLotRows();
+ if(!data.commercial||!data.generic||!data.concentration)return toast('Datos incompletos','Completa al menos comercial, genérico y dosis.','error');
+ if(!lots.length)return toast('Agrega al menos un lote','Cada medicamento debe tener un lote con mes, año y cantidad.','error');
+ const existing=record||state.medicines.find(m=>medicineIdentity(m)===medicineIdentity(data));
+ const target=existing||{id:id('med'),createdAt:iso(),lots:[]};
+ Object.assign(target,data);
+ target.lots=lots.map(l=>({id:l.id||id('lot'),expiryMonth:l.expiryMonth||'',expiryYear:l.expiryYear||'',quantity:Math.max(0,Number(l.quantity)||0),createdAt:target.createdAt||iso(),updatedAt:iso()}));
+ normalizeMedicineRecord(target);
+ if(!record&&existing!==target)state.medicines.push(target);
+ if(record&&!state.medicines.includes(target))state.medicines.push(target);
+ commit(record?'MEDICAMENTO ACTUALIZADO':'MEDICAMENTO INGRESADO',`${data.commercial} · ${target.quantity}`);
+ resetPharmForm();toast('Inventario actualizado');
 }
-function editMedicine(mid){const x=med(mid);if(!x)return;$('#medEdit').value=x.id;$('#commercial').value=x.commercial;$('#generic').value=x.generic;$('#concentration').value=x.concentration;$('#route').value=x.route||'';$('#group').value=x.group||'';$('#quantity').value=x.quantity;$('#cancelMed').hidden=false;openView('farmacia');$('#commercial').focus()}
-function resetPharmForm(){$('#pharmForm').reset();$('#medEdit').value='';$('#cancelMed').hidden=true}
+function editMedicine(mid){const x=med(mid);if(!x)return;$('#medEdit').value=x.id;$('#commercial').value=x.commercial;$('#generic').value=x.generic;$('#concentration').value=x.concentration;$('#route').value=x.route||'';$('#group').value=x.group||'';resetLotRows(x);$('#cancelMed').hidden=false;openView('farmacia');$('#commercial').focus()}
+function resetPharmForm(){$('#pharmForm').reset();$('#medEdit').value='';$('#cancelMed').hidden=true;resetLotRows()}
 async function deleteMedicine(mid){
  if(!canManageInventory())return toast('Acceso restringido','','error');const x=med(mid);if(!x)return;
  if(!await ask('Eliminar medicamento',`¿Eliminar definitivamente ${x.commercial} del inventario?`,'Eliminar',true))return;
  state.meta.tombstones.medicines[mid]=iso();state.medicines=state.medicines.filter(m=>m.id!==mid);addAudit('MEDICAMENTO ELIMINADO',x.commercial);await persistState();renderPharmacy();refreshMedicineOptions();toast('Medicamento eliminado',x.commercial,'info');
-};
+}
 function inventoryColumnKey(header){
  const h=normalizeHeaderName(header);if(!h)return null;
  for(const [key,aliases] of Object.entries(INVENTORY_HEADER_ALIASES)){
@@ -879,6 +1119,192 @@ function parseQuantity(value){const clean=String(value??'').replace(/,/g,'').tri
 function loadScriptAny(urls,test){return new Promise(async(resolve,reject)=>{if(test())return resolve();let last=null;for(const url of urls){try{await loadScript(url);if(test())return resolve()}catch(err){last=err}}reject(last||new Error('No se pudo cargar la biblioteca necesaria.'))})}
 async function ensureXlsx(){await loadScriptAny(XLSX_SCRIPT_URLS,()=>!!window.XLSX)}
 async function ensureJsPdf(){await loadScriptAny(JSPDF_SCRIPT_URLS,()=>!!window.jspdf?.jsPDF)}
+
+function isCryptoKeyLike(value){
+ if(typeof CryptoKey!=='undefined'&&value instanceof CryptoKey)return true;
+ return !!value&&typeof value==='object'&&value.type==='secret'&&value.algorithm?.name==='AES-GCM'&&Array.isArray(value.usages)&&value.usages.includes('encrypt')&&value.usages.includes('decrypt');
+}
+async function ensureStorageKey(){
+ if(isCryptoKeyLike(key))return key;
+ try{
+  if(db){
+   const stored=await idbGet('keys','main-aes');
+   if(isCryptoKeyLike(stored)){key=stored;return key}
+  }
+ }catch(_){/* se regenera abajo */}
+ try{
+  let raw=localStorage.getItem('fg_key_v1');
+  if(!raw){const bytes=crypto.getRandomValues(new Uint8Array(32));raw=bytesToB64(bytes);localStorage.setItem('fg_key_v1',raw)}
+  try{key=await crypto.subtle.importKey('raw',b64ToBytes(raw),{name:'AES-GCM'},false,['encrypt','decrypt'])}
+  catch(_){key=await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+  try{if(db)await idbPut('keys','main-aes',key)}catch(_){/* opcional */}
+  return key;
+ }catch(err){
+  throw Object.assign(new Error(`No se pudo preparar la clave de cifrado local: ${err.message||err}`),{code:'storage-key-error'});
+ }
+}
+
+function setupInventoryDrop(){
+ const zone=$('#inventoryDrop'),input=$('#inventoryFile');if(!zone||!input)return;
+ const setState=on=>zone.classList.toggle('dragover',!!on);
+ const syncFile=async file=>{
+  if(!file)return;
+  try{
+   const dt=new DataTransfer();dt.items.add(file);input.files=dt.files;
+  }catch(_){/* no bloquea */ }
+  try{
+   await readInventoryFile(file);
+   input.dispatchEvent(new Event('change',{bubbles:true}));
+  }catch(err){
+   inventoryImportMessage('Archivo no válido',err.message,'error');
+   toast('Importación inventario',err.message,'error',6000);
+  }
+ };
+ zone.addEventListener('click',e=>{if(e.target===input)return;input.click()});
+ ['dragenter','dragover'].forEach(ev=>zone.addEventListener(ev,e=>{e.preventDefault();e.stopPropagation();setState(true)}));
+ ['dragleave','dragend','drop'].forEach(ev=>zone.addEventListener(ev,e=>{e.preventDefault();e.stopPropagation();setState(false)}));
+ zone.addEventListener('drop',e=>syncFile(e.dataTransfer?.files?.[0]));
+ input.addEventListener('change',async()=>{
+  const file=input.files?.[0];
+  if(!file){
+   inventoryImportMessage('Sin archivo','Selecciona una tabla para continuar.','info');
+   $('#importInventory').disabled=true;
+   return;
+  }
+  inventoryImportMessage('Archivo listo',file.name,'success');
+  $('#importInventory').disabled=!canManageInventory();
+  try{await readInventoryFile(file)}catch(err){inventoryImportMessage('Archivo no válido',err.message,'error');$('#importInventory').disabled=true}
+ });
+}
+
+function showPatientHistory(pid){
+ const p=patient(pid);if(!p)return toast('No se encontró el expediente','','error');
+ if(!canHistory({service:p.service})){toast('Acceso restringido','Tu perfil no puede abrir este expediente.','error');return}
+ if($('#histSearch'))$('#histSearch').value=p.name;
+ if($('#histService'))$('#histService').value='';
+ openView('historial');
+ renderHistory();
+ setTimeout(()=>{
+  const cards=[...document.querySelectorAll('.historyCard')];
+  const match=cards.find(el=>norm(el.textContent).includes(norm(p.name)));
+  match?.scrollIntoView({behavior:'smooth',block:'center'});
+ },120);
+}
+
+async function createPdfDocument(title,landscape=false){
+ await ensureJsPdf();
+ const {jsPDF}=window.jspdf;
+ const doc=new jsPDF({orientation:landscape?'landscape':'portrait',unit:'pt',format:'a4',compress:true});
+ doc.setProperties({title,subject:'Brigadas de Salud Fuerza Generacional',author:'Fuerza Generacional',creator:'Brigadas de Salud Fuerza Generacional'});
+ const ctx={doc,margin:28,width:doc.internal.pageSize.getWidth(),height:doc.internal.pageSize.getHeight(),y:34};
+ doc.setFont('helvetica','bold');doc.setFontSize(18);doc.text(String(title||'Documento'),ctx.margin,ctx.y);ctx.y+=18;
+ doc.setFont('helvetica','normal');doc.setFontSize(9);doc.setTextColor(95);doc.text(`Generado: ${dt(iso(),true)} · Usuario: ${user?.username||'—'} · Perfil: ${ROLES[user?.role]?.label||user?.role||'—'}`,ctx.margin,ctx.y);ctx.y+=18;doc.setTextColor(0);
+ return ctx;
+}
+function ensurePdfSpace(ctx,needed=24){
+ if(ctx.y+needed<=ctx.height-ctx.margin)return;
+ ctx.doc.addPage();ctx.y=ctx.margin;
+}
+function pdfText(ctx,text,opts={}){
+ const {bold=false,size=11,width=null,indent=0,lineGap=14,align='left'}=opts;
+ const doc=ctx.doc;doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(size);
+ const maxWidth=width||ctx.width-ctx.margin*2-indent;
+ const lines=doc.splitTextToSize(String(text??''),maxWidth);
+ ensurePdfSpace(ctx,lines.length*lineGap+8);
+ doc.text(lines,ctx.margin+indent,ctx.y,{align});
+ ctx.y+=lines.length*lineGap;
+}
+function pdfTable(ctx,headers,rows,widths=[]){
+ const doc=ctx.doc;
+ const usable=ctx.width-ctx.margin*2;
+ const cols=headers.length||1;
+ const w=(Array.isArray(widths)&&widths.length===cols?widths.slice():Array.from({length:cols},()=>usable/cols));
+ const sum=w.reduce((a,b)=>a+b,0)||usable;
+ if(Math.abs(sum-usable)>1){for(let i=0;i<w.length;i++)w[i]=w[i]*usable/sum}
+ const pad=4,headH=18,rowMinH=18;
+ const drawHeader=()=>{
+  ensurePdfSpace(ctx,28);
+  let x=ctx.margin;
+  doc.setFont('helvetica','bold');doc.setFontSize(9);doc.setFillColor(240,237,233);doc.setDrawColor(220,214,208);
+  headers.forEach((h,i)=>{doc.rect(x,ctx.y,w[i],headH,'FD');doc.text(String(h),x+pad,ctx.y+12,{maxWidth:w[i]-pad*2});x+=w[i]});
+  ctx.y+=headH;
+ };
+ drawHeader();
+ doc.setFont('helvetica','normal');doc.setFontSize(8.5);
+ rows.forEach(row=>{
+  const lines=row.map((cell,i)=>doc.splitTextToSize(String(cell??''),Math.max(10,w[i]-pad*2)));
+  const h=Math.max(rowMinH,...lines.map(l=>Math.max(rowMinH,l.length*11+6)));
+  if(ctx.y+h>ctx.height-ctx.margin){doc.addPage();ctx.y=ctx.margin;drawHeader()}
+  let x=ctx.margin;
+  row.forEach((cell,i)=>{doc.rect(x,ctx.y,w[i],h);const linesCell=doc.splitTextToSize(String(cell??''),Math.max(10,w[i]-pad*2));doc.text(linesCell,x+pad,ctx.y+11,{maxWidth:w[i]-pad*2});x+=w[i]});
+  ctx.y+=h;
+ });
+}
+function pdfFooterAll(doc){
+ try{
+  const total=doc.getNumberOfPages();
+  for(let i=1;i<=total;i++){
+   doc.setPage(i);
+   const pageWidth=doc.internal.pageSize.getWidth();
+   const pageHeight=doc.internal.pageSize.getHeight();
+   doc.setFont('helvetica','normal');doc.setFontSize(8);doc.setTextColor(120);
+   doc.text(`Página ${i} de ${total} · Brigadas de Salud Fuerza Generacional`,pageWidth-28,pageHeight-18,{align:'right'});
+  }
+  doc.setTextColor(0);
+ }catch(_){ }
+}
+async function buildPatientPdf(pid,visitId=null){
+ const p=patient(pid);if(!p)throw new Error('No se encontró el expediente.');
+ const ctx=await createPdfDocument(`Expediente clínico · ${p.name}`,false);
+ pdfText(ctx,`Beneficiario: ${p.name}`,{bold:true,size:12});
+ pdfText(ctx,`Teléfono: ${p.phone||'—'}   Localidad: ${p.locality||'—'}   Domicilio: ${p.address||'—'}   Servicio solicitado: ${p.service||'—'}`,{size:10,lineGap:13});
+ const visits=[...state.visits.filter(v=>v.patientId===pid&&canHistory(v))].sort((a,b)=>new Date(b.createdAt)-new Date(a.createdAt));
+ const selected=visitId?visits.filter(v=>v.id===visitId):visits;
+ if(!selected.length)pdfText(ctx,'No hay atenciones visibles para este perfil.',{size:10});
+ for(const v of selected){
+  ensurePdfSpace(ctx,70);
+  pdfText(ctx,`Atención · ${dt(v.createdAt,true)} · Área: ${v.service} · Estado: ${STATUS[v.status]||v.status}`,{bold:true,size:11});
+  const vit=v.vitals||{};
+  if(Object.keys(vit).length)pdfText(ctx,`Signos vitales: TA ${vit.bloodPressure||'—'} · FC ${vit.heartRate||'—'} · FR ${vit.respiratoryRate||'—'} · Temp ${vit.temperature||'—'} · Glucosa ${vit.glucose||'—'} · SpO2 ${vit.spo2||'—'} · Peso ${vit.weight||'—'} · Talla ${vit.height||'—'}`,{size:9.5});
+  if(v.clinical){
+   const c=v.clinical;
+   pdfText(ctx,`Historia clínica: Motivo ${c.consultReason||'—'} · Religión ${c.religion||'—'} · Ocupación ${c.occupation||'—'} · Edad ${c.age||'—'}`,{size:9.5});
+  }
+  if(v.medical){
+   const m=v.medical;
+   pdfText(ctx,`Medicina: Dx ${m.diagnosis||'—'} · Tratamiento ${m.treatment||'—'} · Recomendaciones ${m.generalRecommendations||'—'}`,{size:9.5});
+   const meds=(m.medications||[]).map(x=>`${x.medicineName||'Medicamento'} · ${x.dose||'—'} · Cantidad ${x.quantity||0}`);
+   if(meds.length)pdfText(ctx,`Medicamentos: ${meds.join(' | ')}`,{size:9});
+  }
+  if(v.specialty){
+   pdfText(ctx,`${v.service}: ${v.specialty.topic||v.specialty.notes||v.specialty.recommendations||'—'}`,{size:9.5});
+  }
+ }
+ pdfFooterAll(ctx.doc);return ctx.doc;
+}
+async function buildDatabasePdf(){
+ const ctx=await createPdfDocument('Base de datos central · Brigadas de Salud',true);
+ const list=filteredPatients('#dbSearch','#dbService','#dbDate');
+ pdfText(ctx,`Registros visibles: ${list.length}`,{bold:true});
+ const rows=list.map(p=>{const last=[...state.visits.filter(v=>v.patientId===p.id&&canHistory(v))].sort((a,b)=>new Date(b.createdAt)-new Date(a.createdAt))[0];return [dt(p.createdAt||last?.createdAt,true),p.name,p.phone,p.locality,p.address,p.service,canHistory(last)?'Sí':'No']});
+ pdfTable(ctx,['Fecha y hora','Beneficiario','Teléfono','Localidad','Domicilio','Área','Ver historial'],rows,[110,130,85,120,150,95,82]);
+ pdfFooterAll(ctx.doc);return ctx.doc;
+}
+async function buildAuditPdf(){
+ const ctx=await createPdfDocument('Auditoría · Brigadas de Salud',true);
+ const rows=[...state.audit].slice(0,120).map(a=>[dt(a.createdAt,true),a.username,a.action,a.detail]);
+ pdfText(ctx,`Eventos: ${rows.length}`,{bold:true});
+ pdfTable(ctx,['Fecha y hora','Usuario','Acción','Detalle'],rows,[110,110,150,370]);
+ pdfFooterAll(ctx.doc);return ctx.doc;
+}
+function requestSecret(title,description='',showRules=false){
+ return new Promise(resolve=>{
+  openModal(title,`<form id="secretForm" class="grid"><p>${esc(description)}</p><div class="field"><label>Contraseña</label><input id="secretValue" type="password" autocomplete="current-password" required></div>${showRules?'<small>Usa una contraseña fuerte y guárdala en un lugar seguro.</small>':''}<div class="actions"><button class="btn btn-ghost" type="button" data-secret-cancel>Cancelar</button><button class="btn btn-primary" type="submit">Continuar</button></div></form>`,'');
+  $('[data-secret-cancel]').onclick=()=>{closeModal();resolve(null)};
+  $('#secretForm').onsubmit=e=>{e.preventDefault();const v=$('#secretValue').value;closeModal();resolve(v)};
+  setTimeout(()=>$('#secretValue')?.focus(),20);
+ });
+}
 function inventoryImportMessage(title,detail,type='info'){
  const box=$('#inventoryImportStatus');if(!box)return;box.innerHTML=`<strong>${esc(title)}</strong><span>${esc(detail)}</span>`;box.style.borderColor=type==='error'?'#dfb4b4':type==='success'?'#b9d9ca':'var(--line)';box.style.background=type==='error'?'#fff4f4':type==='success'?'#f2fbf6':'var(--surface2)';
 }
@@ -903,13 +1329,26 @@ function rowsFromWorksheet(ws){
  const rows=[],errors=[];
  for(let i=headerIndex+1;i<raw.length;i++){
   const r=Array.isArray(raw[i])?raw[i]:[];if(!r.some(value=>String(value??'').trim()))continue;
+  const expiryValue=mapping.expiry===undefined?'':String(r[mapping.expiry]??'').trim();
+  let expiryMonth=mapping.expiryMonth===undefined?'':String(r[mapping.expiryMonth]??'').trim();
+  let expiryYear=mapping.expiryYear===undefined?'':String(r[mapping.expiryYear]??'').trim();
+  if(expiryValue&&!expiryMonth&&!expiryYear){
+   const s=expiryValue.replace(/\s+/g,'').replace(/[.]/g,'/').replace(/[-]/g,'/');
+   const m=s.match(/^(\d{1,2})\/(\d{2,4})$/)||s.match(/^(\d{4})\/(\d{1,2})$/);
+   if(m){if(m[1].length===4){expiryYear=m[1];expiryMonth=m[2]}else{expiryMonth=m[1];expiryYear=m[2]}}
+  }
   const item={
    commercial:String(r[mapping.commercial]??'').trim(),
    generic:String(r[mapping.generic]??'').trim(),
    concentration:String(r[mapping.concentration]??'').trim(),
    route:mapping.route===undefined?'':String(r[mapping.route]??'').trim(),
    group:mapping.group===undefined?'':String(r[mapping.group]??'').trim(),
-   quantity:parseQuantity(r[mapping.quantity]),sourceRow:i+1
+   lot:mapping.lot===undefined?'':String(r[mapping.lot]??'').trim(),
+   expiry:expiryValue,
+   expiryMonth:expiryMonth,
+   expiryYear:expiryYear,
+   quantity:parseQuantity(r[mapping.quantity]),
+   sourceRow:i+1
   };
   const missing=[];
   if(!item.commercial)missing.push('nombre comercial');
@@ -923,6 +1362,7 @@ function rowsFromWorksheet(ws){
  return{rows,errors,headerIndex:headerIndex+1};
 }
 function validateInventoryFile(file){
+
  if(!file)throw new Error('Selecciona un archivo XLSX, XLS, CSV, TSV o XML.');
  if(Number(file.size)>INVENTORY_MAX_FILE_BYTES)throw new Error('El archivo supera 25 MB. Divide el inventario en archivos más pequeños.');
  const name=String(file.name||'').toLowerCase();
@@ -988,33 +1428,51 @@ async function importInventoryRows(){
   const mode=$('#inventoryImportMode').value;let created=0,updated=0,skipped=0;const now=iso();
   for(const item of inventoryImportRows){
    const existing=state.medicines.find(m=>medicineIdentity(m)===medicineIdentity(item));
+   const lotKey=[String(item.lot||'').trim(),String(item.expiryMonth||''),String(item.expiryYear||'')].join('|');
+   const lotData={id:item.lot||id('lot'),expiry:item.expiry||'',expiryMonth:item.expiryMonth||'',expiryYear:item.expiryYear||'',quantity:item.quantity,createdAt:now,updatedAt:now};
    if(existing){
-    if(mode==='new'){skipped++;continue}
-    existing.quantity=mode==='sum'?Number(existing.quantity||0)+item.quantity:item.quantity;
-    if(item.route)existing.route=item.route;if(item.group)existing.group=item.group;existing.updatedAt=now;updated++;
-   }else{state.medicines.push({id:id('med'),commercial:item.commercial,generic:item.generic,concentration:item.concentration,route:item.route,group:item.group,quantity:item.quantity,createdAt:now,updatedAt:now});created++}
+    existing.commercial=item.commercial;existing.generic=item.generic;existing.concentration=item.concentration;existing.route=item.route;existing.group=item.group;existing.updatedAt=now;
+    if(!Array.isArray(existing.lots))existing.lots=[];
+    const found=existing.lots.find(l=>[String(l.id||'').trim(),String(parseExpiryParts(l).month||''),String(parseExpiryParts(l).year||'')].join('|')===lotKey);
+    if(found){
+     if(mode==='new'){skipped++;continue}
+     found.quantity=mode==='sum'?Number(found.quantity||0)+item.quantity:item.quantity;
+     if(item.expiry)found.expiry=item.expiry;
+     if(item.expiryMonth)found.expiryMonth=item.expiryMonth;
+     if(item.expiryYear)found.expiryYear=item.expiryYear;
+     found.updatedAt=now;updated++;
+    }else{
+     if(mode==='new'&&existing.lots.some(l=>[String(l.id||'').trim(),String(parseExpiryParts(l).month||''),String(parseExpiryParts(l).year||'')].join('|')===lotKey)){skipped++;continue}
+     existing.lots.push(lotData);updated++;
+    }
+    normalizeMedicineRecord(existing);
+   }else{
+    const record={id:id('med'),commercial:item.commercial,generic:item.generic,concentration:item.concentration,route:item.route,group:item.group,lots:[lotData],createdAt:now,updatedAt:now};
+    normalizeMedicineRecord(record);state.medicines.push(record);created++;
+   }
   }
-  addAudit('IMPORTACIÓN DE INVENTARIO',`${inventoryImportFileName}: ${created} nuevos, ${updated} actualizados, ${skipped} omitidos`);await persistState();renderPharmacy();inventoryImportMessage('Importación terminada',`${created} nuevos · ${updated} actualizados · ${skipped} omitidos. Los cambios se guardaron y se sincronizarán con Firebase al estar conectado.`, 'success');toast('Inventario importado',`${created+updated} medicamentos procesados.`);inventoryImportRows=[];inventoryImportErrors=[];inventoryImportFileName='';$('#inventoryFile').value='';$('#importInventory').disabled=true;
+  addAudit('IMPORTACIÓN DE INVENTARIO',`${inventoryImportFileName}: ${created} nuevos, ${updated} actualizados, ${skipped} omitidos`);await persistState();renderPharmacy();refreshMedicineOptions();inventoryImportMessage('Importación terminada',`${created} nuevos · ${updated} actualizados · ${skipped} omitidos. Los cambios se guardaron y se sincronizarán con Firebase al estar conectado.`, 'success');toast('Inventario importado',`${created+updated} medicamentos procesados.`);inventoryImportRows=[];inventoryImportErrors=[];inventoryImportFileName='';$('#inventoryFile').value='';$('#importInventory').disabled=true;
  }catch(err){inventoryImportMessage('No se pudo importar',err.message,'error');toast('Importación fallida',err.message,'error',6000)}
 }
 function downloadWorkbookFile(workbook,filename){
+
  const data=XLSX.write(workbook,{bookType:'xlsx',type:'array',compression:true});
  downloadBlob(new Blob([data],{type:INVENTORY_MIME_XLSX}),filename);
 }
 async function downloadInventoryTemplate(){
  try{
   await ensureXlsx();
-  const headers=['Nombre comercial','Nombre genérico','Dosis / concentración','Vía de administración','Grupo terapéutico','Cantidad'];
-  const sample=[headers,['Paracetamol','Paracetamol','500 mg','Oral','Analgésico / antipirético',30],['Ejemplo 2','Principio activo','10 mg/mL','Oral','Grupo terapéutico',10]];
-  const ws=XLSX.utils.aoa_to_sheet(sample);ws['!cols']=[{wch:24},{wch:24},{wch:24},{wch:24},{wch:30},{wch:12}];ws['!autofilter']={ref:'A1:F3'};
+  const headers=['Nombre comercial','Nombre genérico','Dosis / concentración','Vía de administración','Grupo terapéutico','Lote','Mes de vencimiento','Año de vencimiento','Cantidad'];
+  const sample=[headers,['Paracetamol','Paracetamol','500 mg','Oral','Analgésico / antipirético','A1','08','2027',30],['Paracetamol','Paracetamol','500 mg','Oral','Analgésico / antipirético','A2','01','2028',12]];
+  const ws=XLSX.utils.aoa_to_sheet(sample);ws['!cols']=[{wch:24},{wch:24},{wch:24},{wch:24},{wch:30},{wch:14},{wch:16},{wch:16},{wch:12}];ws['!autofilter']={ref:'A1:I3'};
   const instructions=XLSX.utils.aoa_to_sheet([
    ['PLANTILLA DE INVENTARIO DE FARMACIA'],
    ['Instrucciones'],
    ['1. No cambies ni elimines la fila de encabezados de la hoja Medicamentos.'],
-   ['2. Cantidad debe ser un número entero igual o mayor a cero.'],
-   ['3. Vía de administración y Grupo terapéutico pueden quedar vacíos.'],
+   ['2. Cada fila representa un lote. Si un medicamento tiene otra fecha de vencimiento, agrega otra fila con el mismo nombre.'],
+   ['3. Cantidad debe ser un número entero igual o mayor a cero.'],
    ['4. Puedes borrar los ejemplos antes de importar.']
-  ]);instructions['!cols']=[{wch:90}];
+  ]);instructions['!cols']=[{wch:100}];
   const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'Medicamentos');XLSX.utils.book_append_sheet(wb,instructions,'Instrucciones');
   downloadWorkbookFile(wb,'plantilla_inventario_farmacia.xlsx');toast('Plantilla creada','Se descargó la plantilla XLSX.');
  }catch(err){toast('No se pudo crear la plantilla',err.message,'error',6000)}
@@ -1022,67 +1480,47 @@ async function downloadInventoryTemplate(){
 function escapeXmlValue(value){return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;')}
 async function exportInventoryXml(){
  if(!await authorizeSuperadmin('descargar el inventario XML'))return;
- const rows=[...state.medicines].sort((a,b)=>a.commercial.localeCompare(b.commercial,'es')).map(m=>`  <medicamento>\n    <nombreComercial>${escapeXmlValue(m.commercial)}</nombreComercial>\n    <nombreGenerico>${escapeXmlValue(m.generic)}</nombreGenerico>\n    <dosisConcentracion>${escapeXmlValue(m.concentration)}</dosisConcentracion>\n    <viaAdministracion>${escapeXmlValue(m.route||'')}</viaAdministracion>\n    <grupoTerapeutico>${escapeXmlValue(m.group||'')}</grupoTerapeutico>\n    <cantidad>${Number(m.quantity)||0}</cantidad>\n  </medicamento>`).join('\n');
- const xml=`<?xml version="1.0" encoding="UTF-8"?>\n<inventarioFarmacia generado="${escapeXmlValue(iso())}">\n${rows}\n</inventarioFarmacia>`;
+ const rows=[...state.medicines].sort((a,b)=>a.commercial.localeCompare(b.commercial,'es')).flatMap(m=>medicineLots(m).map(l=>`  <medicamento>
+    <nombreComercial>${escapeXmlValue(m.commercial)}</nombreComercial>
+    <nombreGenerico>${escapeXmlValue(m.generic)}</nombreGenerico>
+    <dosisConcentracion>${escapeXmlValue(m.concentration)}</dosisConcentracion>
+    <viaAdministracion>${escapeXmlValue(m.route||'')}</viaAdministracion>
+    <grupoTerapeutico>${escapeXmlValue(m.group||'')}</grupoTerapeutico>
+    <lote>${escapeXmlValue(l.id||'')}</lote>
+    <mesVencimiento>${escapeXmlValue(parseExpiryParts(l).month||'')}</mesVencimiento>
+    <anioVencimiento>${escapeXmlValue(parseExpiryParts(l).year||'')}</anioVencimiento>
+    <cantidad>${Number(l.quantity)||0}</cantidad>
+  </medicamento>`)).join('\\n');
+ const xml=`<?xml version="1.0" encoding="UTF-8"?>
+<inventarioFarmacia generado="${escapeXmlValue(iso())}">
+${rows}
+</inventarioFarmacia>`;
  downloadBlob(new Blob([xml],{type:'application/xml;charset=utf-8'}),`inventario_farmacia_${new Date().toISOString().slice(0,10)}.xml`);addAudit('INVENTARIO XML EXPORTADO',`${state.medicines.length} medicamentos`);scheduleSave('',false);toast('XML exportado',`${state.medicines.length} medicamentos.`);
 }
 async function exportInventoryXlsx(){
  if(!await authorizeSuperadmin('descargar el inventario XLSX'))return;
  try{
   await ensureXlsx();
-  const headers=['Estado','Nombre comercial','Nombre genérico','Dosis / concentración','Vía de administración','Grupo terapéutico','Cantidad','Última actualización'];
+  const headers=['Estado','Nombre comercial','Nombre genérico','Dosis / concentración','Vía de administración','Grupo terapéutico','Lote','Mes','Año','Cantidad','Última actualización'];
   const medicines=[...state.medicines].sort((a,b)=>String(a.commercial||'').localeCompare(String(b.commercial||''),'es'));
-  const data=medicines.map(m=>[Number(m.quantity)>=6?'Disponible':Number(m.quantity)>0?'Bajo':'Agotado',m.commercial||'',m.generic||'',m.concentration||'',m.route||'',m.group||'',Number(m.quantity)||0,dt(m.updatedAt,true)]);
-  const ws=XLSX.utils.aoa_to_sheet([headers,...data]);ws['!cols']=[{wch:14},{wch:24},{wch:24},{wch:22},{wch:22},{wch:28},{wch:12},{wch:24}];ws['!autofilter']={ref:`A1:H${Math.max(1,data.length+1)}`};
-  const summary=XLSX.utils.aoa_to_sheet([
-   ['RESUMEN DEL INVENTARIO'],['Fecha de exportación',dt(iso(),true)],['Medicamentos registrados',medicines.length],['Con existencia',medicines.filter(m=>Number(m.quantity)>0).length],['Agotados',medicines.filter(m=>Number(m.quantity)<=0).length]
-  ]);summary['!cols']=[{wch:28},{wch:28}];
-  const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'Inventario');XLSX.utils.book_append_sheet(wb,summary,'Resumen');
-  const filename=`inventario_farmacia_${new Date().toISOString().slice(0,10)}.xlsx`;downloadWorkbookFile(wb,filename);
-  addAudit('EXPORTACIÓN XLSX DE FARMACIA',`${medicines.length} medicamentos`);scheduleSave('',false);toast('Inventario exportado',filename);
- }catch(err){toast('No se pudo exportar XLSX',err.message,'error',6000)}
+  const data=medicines.flatMap(m=>medicineLots(m).map(l=>[Number(l.quantity)>=6?'Disponible':Number(l.quantity)>0?'Bajo':'Agotado',m.commercial||'',m.generic||'',m.concentration||'',m.route||'',m.group||'',l.id||'',parseExpiryParts(l).month||'',parseExpiryParts(l).year||'',Number(l.quantity)||0,dt(m.updatedAt,true)]));
+  const ws=XLSX.utils.aoa_to_sheet([headers,...data]);ws['!cols']=[{wch:12},{wch:24},{wch:24},{wch:24},{wch:20},{wch:24},{wch:16},{wch:10},{wch:10},{wch:10},{wch:18}];ws['!autofilter']={ref:`A1:K${data.length+1}`};
+  const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'Inventario');
+  downloadWorkbookFile(wb,`inventario_farmacia_${new Date().toISOString().slice(0,10)}.xlsx`);
+  addAudit('INVENTARIO XLSX EXPORTADO',`${state.medicines.length} medicamentos`);
+  scheduleSave('',false);toast('XLSX exportado',`${state.medicines.length} medicamentos.`);
+ }catch(err){toast('No se pudo exportar a XLSX',err.message,'error',6000)}
 }
-function setupInventoryDrop(){const zone=$('#inventoryDrop');if(!zone)return;['dragenter','dragover'].forEach(ev=>zone.addEventListener(ev,e=>{e.preventDefault();zone.classList.add('drag')}));['dragleave','drop'].forEach(ev=>zone.addEventListener(ev,e=>{e.preventDefault();zone.classList.remove('drag')}));zone.addEventListener('drop',async e=>{const f=e.dataTransfer.files?.[0];if(!f)return;const input=$('#inventoryFile');try{const dt=new DataTransfer();dt.items.add(f);input.files=dt.files}catch(_){/* algunos navegadores no permiten asignar files */}try{await readInventoryFile(f)}catch(err){inventoryImportMessage('Archivo no válido',err.message,'error')}})}
-
-function historyFields(obj,omit=[]){
- const entries=Object.entries(obj||{}).filter(([k,v])=>!omit.includes(k)&&v!==''&&v!==null&&v!==undefined&&v!==false&&k!=='medications');
- if(!entries.length)return '<div class="recordEmpty">Sin información registrada en este apartado.</div>';
- return `<div class="recordGrid">${entries.map(([k,v])=>`<div class="recordField"><span>${esc(PDF_LABELS?.[k]||k.replace(/([A-Z])/g,' $1'))}</span><strong>${esc(pdfValue(v))}</strong></div>`).join('')}</div>`;
+async function buildInventoryPdf(){
+ const ctx=await createPdfDocument('Inventario de farmacia',true);
+ const list=[...state.medicines].sort((a,b)=>a.commercial.localeCompare(b.commercial,'es'));
+ pdfText(ctx,`Medicamentos: ${list.length} · Con existencia: ${list.filter(m=>Number(m.quantity)>0).length} · Agotados: ${list.filter(m=>Number(m.quantity)<=0).length}`,{bold:true});
+ const rows=list.flatMap(m=>medicineLots(m).map(l=>[Number(l.quantity)>=6?'Disponible':Number(l.quantity)>0?'Bajo':'Agotado',m.commercial,m.generic,m.concentration,m.route||'—',m.group||'—',formatExpiry(l),Number(l.quantity)||0]));
+ pdfTable(ctx,['Estado','Comercial','Genérico','Dosis / concentración','Vía','Grupo','Vence','Cantidad'],rows,[58,118,118,120,88,122,76,48]);
+ pdfFooterAll(ctx.doc);return ctx.doc
 }
-function historyMedicationTable(items=[]){
- if(!items.length)return '<div class="recordEmpty">Sin medicamentos registrados.</div>';
- return `<div class="tableWrap"><table><thead><tr><th>Medicamento</th><th>Dosis / indicaciones</th><th>Cantidad</th></tr></thead><tbody>${items.map(x=>`<tr><td><strong>${esc(med(x.medicineId)?.commercial||'Medicamento no disponible')}</strong></td><td>${esc(x.dose||'—')}</td><td>${esc(x.quantity||'—')}</td></tr>`).join('')}</tbody></table></div>`;
-}
-function patientHistoryHtml(pid){
- const p=patient(pid);if(!p)return '<div class="empty">Expediente no encontrado.</div>';
- const visits=state.visits.filter(v=>v.patientId===pid&&canHistory(v)).sort((a,b)=>new Date(b.createdAt)-new Date(a.createdAt));
- const head=`<div class="recordHero"><div><div class="eyebrow">Expediente clínico</div><h3>${esc(p.name)}</h3><p>${esc(p.phone)} · ${esc(p.locality)} · ${esc(p.address)}</p><div class="recordMeta"><span class="chip">Registro: ${esc(dt(p.createdAt,true))}</span><span class="chip">${visits.length} atención${visits.length===1?'':'es'}</span></div></div><span class="status in_service">Autorizado</span></div>`;
- if(!visits.length)return head+'<div class="empty">No hay atenciones visibles para este perfil.</div>';
- const body=visits.map(v=>`<section class="recordSection"><header><div><h3>${esc(v.service)}</h3><small>${esc(dt(v.createdAt,true))}</small></div>${badge(v.status)}</header><div class="recordSectionBody">${v.vitals?`<h4>Signos vitales</h4>${historyFields(v.vitals,['patientId','staffId','capturedBy'])}`:''}${v.clinical?`<h4>Historia clínica</h4>${historyFields(v.clinical,['patientId','staffId','name'])}`:''}${v.medical?`<h4>Consulta médica</h4>${historyFields(v.medical,['inventoryApplied'])}${historyMedicationTable(v.medical.medications||[])}`:''}${v.specialty?`<h4>${esc(v.service)}</h4>${historyFields(v.specialty,['patientId','staffId','service'])}${historyMedicationTable(v.specialty.medications||[])}`:''}${!v.vitals&&!v.clinical&&!v.medical&&!v.specialty?'<div class="recordEmpty">Atención registrada sin datos clínicos adicionales.</div>':''}</div></section>`).join('');
- return head+body;
-}
-function showPatientHistory(pid){
- const p=patient(pid);if(!p)return;
- openModal(`Expediente · ${p.name}`,patientHistoryHtml(pid),`<button class="btn btn-ghost" data-close>Cerrar</button><button class="btn btn-secondary" data-modal-preview-pdf="${pid}">Visualizar PDF</button><button class="btn btn-primary" data-modal-pdf="${pid}">Descargar PDF</button>`);
-}
-function pdfValue(value){if(value===true)return'Sí';if(value===false)return'No';if(value===null||value===undefined||value==='')return'—';if(Array.isArray(value))return value.map(pdfValue).join(', ');if(typeof value==='object')return JSON.stringify(value);return String(value)}
-const PDF_LABELS={staffId:'Personal responsable',patientId:'Beneficiario',bloodPressure:'Tensión arterial',heartRate:'Frecuencia cardiaca',respiratoryRate:'Frecuencia respiratoria',temperature:'Temperatura',glucose:'Glucosa',spo2:'SpO₂',weight:'Peso',height:'Talla',hivTest:'Prueba VIH',hivResult:'Resultado VIH',capturedAt:'Capturado',name:'Nombre',civilStatus:'Estado civil',religion:'Religión',birthDate:'Fecha de nacimiento',age:'Edad',occupation:'Ocupación',consultReason:'Motivo de consulta',specificAllergies:'Alergias específicas',medicationWhich:'Medicamentos actuales',familyDetails:'Antecedentes familiares',diet:'Alimentación',exposureDetails:'Exposiciones',topic:'Punto a tratar',notes:'Notas',vaccinesGiven:'Vacunas colocadas',savedAt:'Guardado'};
-function objectLines(obj){return Object.entries(obj||{}).filter(([k,v])=>!['patientId','service','medications','inventoryApplied','_savedAt'].includes(k)&&v!==''&&v!==null&&v!==undefined&&v!==false).map(([k,v])=>`${PDF_LABELS[k]||k.replace(/([A-Z])/g,' $1')}: ${pdfValue(v)}`)}
-function pdfContext(doc,title){const pageSize=doc.internal.pageSize;return{doc,title,margin:42,width:pageSize.getWidth()-84,pageHeight:pageSize.getHeight(),y:82}}
-function pdfHeader(ctx){const {doc}=ctx;doc.setFillColor(108,32,56);doc.rect(0,0,doc.internal.pageSize.getWidth(),52,'F');doc.setTextColor(255,255,255);doc.setFont('helvetica','bold');doc.setFontSize(15);doc.text(ctx.title,42,31);doc.setFontSize(8);doc.setFont('helvetica','normal');doc.text('Brigadas de Salud · Fuerza Generacional',doc.internal.pageSize.getWidth()-42,31,{align:'right'});doc.setTextColor(38,35,38);ctx.y=76}
-function pdfNewPage(ctx){ctx.doc.addPage();pdfHeader(ctx)}
-function pdfEnsure(ctx,needed=28){if(ctx.y+needed>ctx.pageHeight-42)pdfNewPage(ctx)}
-function pdfText(ctx,text,{size=9,bold=false,color=[38,35,38],gap=4,indent=0}={}){const {doc}=ctx;doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(size);doc.setTextColor(...color);const lines=doc.splitTextToSize(pdfValue(text),ctx.width-indent);for(const line of lines){pdfEnsure(ctx,size+6);doc.text(line,ctx.margin+indent,ctx.y);ctx.y+=size+3}ctx.y+=gap}
-function pdfSection(ctx,heading,lines=[]){pdfEnsure(ctx,40);ctx.y+=5;ctx.doc.setFillColor(242,227,232);ctx.doc.roundedRect(ctx.margin,ctx.y-14,ctx.width,22,5,5,'F');pdfText(ctx,heading,{size:11,bold:true,color:[108,32,56],gap:8,indent:8});for(const line of lines)pdfText(ctx,line,{size:9,gap:2})}
-function pdfTable(ctx,headers,rows,widths=null){const {doc}=ctx;const total=ctx.width;const cols=widths||headers.map(()=>total/headers.length);const drawHeader=()=>{pdfEnsure(ctx,28);doc.setFillColor(108,32,56);doc.rect(ctx.margin,ctx.y-14,total,23,'F');doc.setTextColor(255,255,255);doc.setFont('helvetica','bold');doc.setFontSize(7.5);let x=ctx.margin;headers.forEach((h,i)=>{doc.text(doc.splitTextToSize(String(h),cols[i]-8),x+4,ctx.y-3);x+=cols[i]});ctx.y+=16};drawHeader();for(const row of rows){const cellLines=row.map((v,i)=>doc.splitTextToSize(pdfValue(v),cols[i]-8));const lineCount=Math.max(1,...cellLines.map(a=>a.length));const height=Math.max(22,lineCount*9+8);if(ctx.y+height>ctx.pageHeight-42){pdfNewPage(ctx);drawHeader()}let x=ctx.margin;doc.setDrawColor(218,211,204);doc.setTextColor(38,35,38);doc.setFont('helvetica','normal');doc.setFontSize(7.5);row.forEach((v,i)=>{doc.rect(x,ctx.y-14,cols[i],height);doc.text(cellLines[i],x+4,ctx.y-3);x+=cols[i]});ctx.y+=height}}
-function pdfFooterAll(doc){const total=doc.getNumberOfPages();for(let i=1;i<=total;i++){doc.setPage(i);doc.setTextColor(113,107,104);doc.setFontSize(8);doc.setFont('helvetica','normal');doc.text(`Generado ${new Date().toLocaleString('es-MX')} · Página ${i} de ${total}`,42,doc.internal.pageSize.getHeight()-22);doc.text('Documento clínico confidencial',doc.internal.pageSize.getWidth()-42,doc.internal.pageSize.getHeight()-22,{align:'right'})}}
-async function createPdfDocument(title,landscape=false){await ensureJsPdf();const {jsPDF}=window.jspdf;const doc=new jsPDF({orientation:landscape?'landscape':'portrait',unit:'pt',format:'letter',compress:true,putOnlyUsedFonts:true});doc.setProperties({title,subject:'Brigadas de Salud Fuerza Generacional',author:'Fuerza Generacional',creator:`Sistema clínico integral ${APP_VERSION}`});const ctx=pdfContext(doc,title);pdfHeader(ctx);return ctx}
-function patientVisitsForPdf(pid,visitId=null){return state.visits.filter(v=>v.patientId===pid&&canHistory(v)&&(visitId?v.id===visitId:true)).sort((a,b)=>new Date(a.createdAt)-new Date(b.createdAt))}
-async function buildPatientPdf(pid,visitId=null){const p=patient(pid);if(!p)throw new Error('No se encontró al beneficiario.');const ctx=await createPdfDocument(`Expediente · ${p.name}`);pdfSection(ctx,'Datos del beneficiario',[`Nombre: ${p.name}`,`Teléfono: ${p.phone}`,`Localidad: ${p.locality}`,`Domicilio: ${p.address}`,`Registro: ${dt(p.createdAt,true)}`]);for(const v of patientVisitsForPdf(pid,visitId)){pdfSection(ctx,`Atención · ${v.service} · ${dt(v.createdAt,true)}`,[`Estado: ${STATUS[v.status]||v.status}`,`Inicio: ${dt(v.createdAt,true)}`,v.completedAt?`Finalización: ${dt(v.completedAt,true)}`:'']);if(v.vitals)pdfSection(ctx,'Signos vitales',objectLines(v.vitals));if(v.clinical)pdfSection(ctx,'Historia clínica',objectLines(v.clinical));if(v.medical){pdfSection(ctx,'Consulta médica',[`Diagnóstico: ${v.medical.diagnosis||'—'}`,`Tratamiento: ${v.medical.treatment||'—'}`,`Recomendaciones generales: ${v.medical.generalRecommendations||'—'}`]);if(v.medical.medications?.length)pdfTable(ctx,['Medicamento','Dosis / indicaciones','Cantidad'],v.medical.medications.map(x=>[med(x.medicineId)?.commercial||'Medicamento no disponible',x.dose||'—',x.quantity]),[190,260,70])}if(v.specialty){pdfSection(ctx,v.service,objectLines(v.specialty));if(v.specialty.medications?.length)pdfTable(ctx,['Medicamento','Dosis / indicaciones','Cantidad'],v.specialty.medications.map(x=>[med(x.medicineId)?.commercial||'Medicamento no disponible',x.dose||'—',x.quantity]),[190,260,70])}}pdfFooterAll(ctx.doc);return ctx.doc}
-async function buildDatabasePdf(){const list=filteredPatients('#dbSearch','#dbService','#dbDate');const ctx=await createPdfDocument('Base de datos de beneficiarios',true);pdfText(ctx,`Registros incluidos: ${list.length}`,{bold:true});pdfTable(ctx,['Fecha y hora','Beneficiario','Teléfono','Localidad','Domicilio','Área'],list.map(p=>{const v=latestVisit(p.id);return[dt(p.createdAt,true),p.name,p.phone,p.locality,p.address,v?.service||p.service]}),[92,145,78,115,185,93]);pdfFooterAll(ctx.doc);return ctx.doc}
-async function buildAuditPdf(){const ctx=await createPdfDocument('Auditoría del sistema',true);pdfTable(ctx,['Fecha y hora','Usuario','Acción','Detalle'],state.audit.map(a=>[dt(a.createdAt,true),a.username,a.action,a.detail]),[115,115,160,318]);pdfFooterAll(ctx.doc);return ctx.doc}
-async function buildInventoryPdf(){const ctx=await createPdfDocument('Inventario de farmacia',true);const list=[...state.medicines].sort((a,b)=>a.commercial.localeCompare(b.commercial,'es'));pdfText(ctx,`Medicamentos: ${list.length} · Con existencia: ${list.filter(m=>Number(m.quantity)>0).length} · Agotados: ${list.filter(m=>Number(m.quantity)<=0).length}`,{bold:true});pdfTable(ctx,['Estado','Comercial','Genérico','Dosis / concentración','Vía','Grupo','Cantidad'],list.map(m=>[Number(m.quantity)>=6?'Disponible':Number(m.quantity)>0?'Bajo':'Agotado',m.commercial,m.generic,m.concentration,m.route||'—',m.group||'—',Number(m.quantity)||0]),[58,122,122,126,88,140,52]);pdfFooterAll(ctx.doc);return ctx.doc}
-function downloadBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},5000)}
+function downloadBlob(blob,name){
+const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},5000)}
 async function ensurePdfJs(){
  if(!window.pdfjsLib)await loadScriptAny(PDFJS_SCRIPT_URLS,()=>!!window.pdfjsLib);
  const loaded=PDFJS_SCRIPT_URLS.findIndex(src=>document.querySelector(`script[data-src="${src}"][data-loaded="1"]`));
@@ -1428,7 +1866,7 @@ function initializeEvents(){
  $('#modalX').addEventListener('click',closeModal);
  $('#modalBack').addEventListener('click',e=>{if(e.target===e.currentTarget)closeModal()});
  $('#modalFoot').addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeModal()});
- document.addEventListener('input',e=>{const q=e.target.closest('.medSearch');if(q)updateLineMedicineOptions(q.closest('.medLine'))});
+ document.addEventListener('input',e=>{const q=e.target.closest('.medSearch');if(q)updateLineMedicineOptions(q.closest('.medLine'));const lot=e.target.closest('#lotLines input');if(lot)updatePharmacyLotTotals()});
  document.addEventListener('click',async e=>{
   const securePdf=e.target.closest('[data-secure-pdf-download]');if(securePdf){if(pendingPdfDownload)await secureDownloadBlob(pendingPdfDownload.blob,pendingPdfDownload.name,'descargar el PDF confidencial');return}
   const nav=e.target.closest('[data-nav]');if(nav)return openView(nav.dataset.nav);
@@ -1447,7 +1885,10 @@ function initializeEvents(){
   const rs=e.target.closest('[data-release-staff]');if(rs)return releaseStaff(rs.dataset.releaseStaff);
   const em=e.target.closest('[data-edit-med]');if(em)return editMedicine(em.dataset.editMed);
   const dm=e.target.closest('[data-delete-med]');if(dm)return deleteMedicine(dm.dataset.deleteMed);
+  const rxs=e.target.closest('[data-surtir-rx]');if(rxs)return surtirPrescription(rxs.dataset.surtirRx);
+  const rxc=e.target.closest('[data-cancel-rx]');if(rxc)return cancelPrescription(rxc.dataset.cancelRx);
   const rm=e.target.closest('.removeMedLine');if(rm){const parent=rm.closest('.medLine')?.parentElement;if(parent?.children.length>1)rm.closest('.medLine').remove();else toast('Conserva una línea','Puedes dejarla sin medicamento.','info');return}
+  const rl=e.target.closest('.removeLotRow');if(rl){const parent=rl.closest('#lotLines');if(parent?.children.length>1)rl.closest('.lotRow').remove();else toast('Conserva un lote','Cada medicamento necesita al menos un lote.','info');updatePharmacyLotTotals();return}
  });
  $('#regForm').addEventListener('submit',handleRegistration);
  $('#regPhone').addEventListener('input',e=>e.target.value=e.target.value.replace(/\D/g,'').slice(0,10));
@@ -1465,6 +1906,8 @@ function initializeEvents(){
  $('#medStaff').addEventListener('change',updateDoctorInfo);
  $('#addMedLine').addEventListener('click',()=>appendMedicineLine($('#medLines'),null,'medicine'));
  $('#addCosMed').addEventListener('click',()=>appendMedicineLine($('#cosMedLines'),null,'cosmedicine'));
+ $('#addLotRow').addEventListener('click',()=>appendLotRow());
+ $('#resetLotRows').addEventListener('click',()=>resetLotRows());
  $$('form[data-specialty]').forEach(form=>{
   form.addEventListener('submit',e=>{e.preventDefault();saveSpecialty(form)});
   form.addEventListener('input',()=>autosaveSpecialty(form));
